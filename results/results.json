@@ -1,0 +1,3492 @@
+{
+  "dataset": {
+    "name": "Living donor kidney",
+    "source": "CZ CELLxGENE Discover",
+    "dataset_id": "0bae7ebf-eb54-46a6-be9a-3461cecefa4c",
+    "dataset_version_id": "a305d1c6-2e04-42af-8643-ff300cfafacf",
+    "licence": "CC BY 4.0 (all data on CZ CELLxGENE Discover)",
+    "publication_doi": "10.1038/s41467-022-35297-z",
+    "n_cells": 27675,
+    "n_genes": 26791,
+    "n_donors": 19,
+    "cells_per_label": {
+      "epithelial cell of proximal tubule": 20983,
+      "kidney loop of Henle cortical thick ascending limb epithelial cell": 1156,
+      "kidney loop of Henle descending limb epithelial cell": 1011,
+      "mononuclear phagocyte": 999,
+      "T cell": 938,
+      "kidney capillary endothelial cell": 572,
+      "natural killer cell": 466,
+      "renal principal cell": 455,
+      "renal alpha-intercalated cell": 304,
+      "renal beta-intercalated cell": 130,
+      "mesangial cell": 130,
+      "kidney connecting tubule epithelial cell": 122,
+      "kidney distal convoluted tubule epithelial cell": 109,
+      "unknown": 107,
+      "B cell": 68,
+      "parietal epithelial cell": 64,
+      "kidney cortex collecting duct epithelial cell": 45,
+      "podocyte": 16
+    }
+  },
+  "sex_check": {
+    "donors": [
+      {
+        "donor": "HKB10",
+        "n_cells": 584,
+        "recorded": "female",
+        "authors": "female",
+        "inferred": "female",
+        "xist_cpm": 303.9411768135886,
+        "y_cpm": 0.0,
+        "agrees": true
+      },
+      {
+        "donor": "HKB11",
+        "n_cells": 315,
+        "recorded": "female",
+        "authors": "female",
+        "inferred": "female",
+        "xist_cpm": 247.82801433911948,
+        "y_cpm": 0.49864791617529064,
+        "agrees": true
+      },
+      {
+        "donor": "HKB13",
+        "n_cells": 938,
+        "recorded": "female",
+        "authors": "female",
+        "inferred": "female",
+        "xist_cpm": 282.7251305025227,
+        "y_cpm": 0.3466893077897274,
+        "agrees": true
+      },
+      {
+        "donor": "HKB14",
+        "n_cells": 1080,
+        "recorded": "male",
+        "authors": "male",
+        "inferred": "male",
+        "xist_cpm": 0.0,
+        "y_cpm": 614.6919797364654,
+        "agrees": true
+      },
+      {
+        "donor": "HKB15",
+        "n_cells": 4738,
+        "recorded": "male",
+        "authors": "male",
+        "inferred": "male",
+        "xist_cpm": 0.0,
+        "y_cpm": 735.8316895959404,
+        "agrees": true
+      },
+      {
+        "donor": "HKB16",
+        "n_cells": 2366,
+        "recorded": "female",
+        "authors": "female",
+        "inferred": "female",
+        "xist_cpm": 37.67463809577785,
+        "y_cpm": 0.10810513083436972,
+        "agrees": true
+      },
+      {
+        "donor": "HKB17",
+        "n_cells": 3739,
+        "recorded": "female",
+        "authors": "female",
+        "inferred": "female",
+        "xist_cpm": 99.31212032809287,
+        "y_cpm": 0.12564792551631182,
+        "agrees": true
+      },
+      {
+        "donor": "HKB18",
+        "n_cells": 3280,
+        "recorded": "female",
+        "authors": "female",
+        "inferred": "female",
+        "xist_cpm": 94.70345375693579,
+        "y_cpm": 0.17936260181237837,
+        "agrees": true
+      },
+      {
+        "donor": "HKB19",
+        "n_cells": 126,
+        "recorded": "male",
+        "authors": "male",
+        "inferred": "male",
+        "xist_cpm": 0.0,
+        "y_cpm": 550.0938054699853,
+        "agrees": true
+      },
+      {
+        "donor": "HKB21",
+        "n_cells": 344,
+        "recorded": "male",
+        "authors": "male",
+        "inferred": "male",
+        "xist_cpm": 0.0,
+        "y_cpm": 720.0652606898218,
+        "agrees": true
+      },
+      {
+        "donor": "HKB23",
+        "n_cells": 1102,
+        "recorded": "male",
+        "authors": "male",
+        "inferred": "male",
+        "xist_cpm": 0.0,
+        "y_cpm": 727.8660207775386,
+        "agrees": true
+      },
+      {
+        "donor": "HKB24",
+        "n_cells": 1182,
+        "recorded": "female",
+        "authors": "female",
+        "inferred": "female",
+        "xist_cpm": 184.26180592063875,
+        "y_cpm": 0.0,
+        "agrees": true
+      },
+      {
+        "donor": "HKB26",
+        "n_cells": 553,
+        "recorded": "female",
+        "authors": "male",
+        "inferred": "male",
+        "xist_cpm": 0.0,
+        "y_cpm": 657.8464263166379,
+        "agrees": false
+      },
+      {
+        "donor": "HKB27",
+        "n_cells": 1041,
+        "recorded": "male",
+        "authors": "female",
+        "inferred": "female",
+        "xist_cpm": 446.76052367275736,
+        "y_cpm": 0.0,
+        "agrees": false
+      },
+      {
+        "donor": "HKB28",
+        "n_cells": 712,
+        "recorded": "male",
+        "authors": "male",
+        "inferred": "male",
+        "xist_cpm": 0.0,
+        "y_cpm": 683.5393711224845,
+        "agrees": true
+      },
+      {
+        "donor": "HKB31",
+        "n_cells": 606,
+        "recorded": "female",
+        "authors": "female",
+        "inferred": "female",
+        "xist_cpm": 135.83753480289099,
+        "y_cpm": 0.17527423845534318,
+        "agrees": true
+      },
+      {
+        "donor": "HKB32",
+        "n_cells": 1811,
+        "recorded": "male",
+        "authors": "male",
+        "inferred": "male",
+        "xist_cpm": 0.0,
+        "y_cpm": 720.383596115796,
+        "agrees": true
+      },
+      {
+        "donor": "HKB33",
+        "n_cells": 1894,
+        "recorded": "female",
+        "authors": "female",
+        "inferred": "female",
+        "xist_cpm": 199.6818881782433,
+        "y_cpm": 0.10067148383072512,
+        "agrees": true
+      },
+      {
+        "donor": "HKB34",
+        "n_cells": 1264,
+        "recorded": "male",
+        "authors": "male",
+        "inferred": "male",
+        "xist_cpm": 0.0,
+        "y_cpm": 629.4640416071795,
+        "agrees": true
+      }
+    ],
+    "n_y_genes": 26,
+    "mismatched": [
+      "HKB26",
+      "HKB27"
+    ],
+    "note": "recorded = the standardised 'sex' column of the file; authors = the grouping the dataset's authors used; inferred = from XIST and Y-chromosome counts."
+  },
+  "qc": {
+    "n_cells_before": 27675,
+    "n_cells_after": 21720,
+    "n_genes_before": 26791,
+    "n_genes_after": 22626,
+    "removed_low_genes": 0,
+    "removed_low_counts": 0,
+    "removed_high_mt": 5878,
+    "n_doublets_removed": 77,
+    "median_genes_per_cell": 2125.0,
+    "median_counts_per_cell": 7110.0,
+    "median_pct_mt": 24.02120018005371
+  },
+  "clustering": {
+    "key": "leiden",
+    "resolution": 1.0,
+    "n_clusters": 30,
+    "sizes": [
+      {
+        "cluster": "7",
+        "n_cells": 2338
+      },
+      {
+        "cluster": "16",
+        "n_cells": 2171
+      },
+      {
+        "cluster": "9",
+        "n_cells": 1829
+      },
+      {
+        "cluster": "6",
+        "n_cells": 1756
+      },
+      {
+        "cluster": "17",
+        "n_cells": 1744
+      },
+      {
+        "cluster": "8",
+        "n_cells": 1604
+      },
+      {
+        "cluster": "3",
+        "n_cells": 1155
+      },
+      {
+        "cluster": "18",
+        "n_cells": 909
+      },
+      {
+        "cluster": "10",
+        "n_cells": 759
+      },
+      {
+        "cluster": "23",
+        "n_cells": 743
+      },
+      {
+        "cluster": "21",
+        "n_cells": 707
+      },
+      {
+        "cluster": "26",
+        "n_cells": 640
+      },
+      {
+        "cluster": "25",
+        "n_cells": 531
+      },
+      {
+        "cluster": "2",
+        "n_cells": 528
+      },
+      {
+        "cluster": "24",
+        "n_cells": 480
+      },
+      {
+        "cluster": "4",
+        "n_cells": 428
+      },
+      {
+        "cluster": "1",
+        "n_cells": 414
+      },
+      {
+        "cluster": "19",
+        "n_cells": 397
+      },
+      {
+        "cluster": "11",
+        "n_cells": 379
+      },
+      {
+        "cluster": "0",
+        "n_cells": 357
+      },
+      {
+        "cluster": "28",
+        "n_cells": 323
+      },
+      {
+        "cluster": "20",
+        "n_cells": 320
+      },
+      {
+        "cluster": "29",
+        "n_cells": 312
+      },
+      {
+        "cluster": "15",
+        "n_cells": 299
+      },
+      {
+        "cluster": "13",
+        "n_cells": 241
+      },
+      {
+        "cluster": "22",
+        "n_cells": 94
+      },
+      {
+        "cluster": "12",
+        "n_cells": 82
+      },
+      {
+        "cluster": "14",
+        "n_cells": 74
+      },
+      {
+        "cluster": "27",
+        "n_cells": 68
+      },
+      {
+        "cluster": "5",
+        "n_cells": 38
+      }
+    ],
+    "nmi_with_donor": 0.2691960562745575
+  },
+  "target_cells": {
+    "flag": {
+      "key": "is_proximal_tubule",
+      "markers": [
+        "LRP2",
+        "SLC34A1",
+        "ALDOB",
+        "CUBN",
+        "GATM"
+      ],
+      "clusters": [
+        {
+          "cluster": "10",
+          "n_cells": 759,
+          "score": -0.578645090667018,
+          "flagged": false
+        },
+        {
+          "cluster": "24",
+          "n_cells": 480,
+          "score": -0.5584261261317879,
+          "flagged": false
+        },
+        {
+          "cluster": "0",
+          "n_cells": 357,
+          "score": -0.5478561682099639,
+          "flagged": false
+        },
+        {
+          "cluster": "4",
+          "n_cells": 428,
+          "score": -0.5036292321069566,
+          "flagged": false
+        },
+        {
+          "cluster": "23",
+          "n_cells": 743,
+          "score": -0.4846424752313388,
+          "flagged": false
+        },
+        {
+          "cluster": "22",
+          "n_cells": 94,
+          "score": -0.4531573242931924,
+          "flagged": false
+        },
+        {
+          "cluster": "26",
+          "n_cells": 640,
+          "score": -0.43164926041942087,
+          "flagged": false
+        },
+        {
+          "cluster": "27",
+          "n_cells": 68,
+          "score": -0.40384130393976675,
+          "flagged": false
+        },
+        {
+          "cluster": "25",
+          "n_cells": 531,
+          "score": -0.37995480061643766,
+          "flagged": false
+        },
+        {
+          "cluster": "13",
+          "n_cells": 241,
+          "score": -0.31412743270397187,
+          "flagged": false
+        },
+        {
+          "cluster": "15",
+          "n_cells": 299,
+          "score": -0.2734914990332613,
+          "flagged": false
+        },
+        {
+          "cluster": "14",
+          "n_cells": 74,
+          "score": -0.2557317384835836,
+          "flagged": false
+        },
+        {
+          "cluster": "5",
+          "n_cells": 38,
+          "score": -0.2489086084205069,
+          "flagged": false
+        },
+        {
+          "cluster": "21",
+          "n_cells": 707,
+          "score": -0.07872599295186355,
+          "flagged": false
+        },
+        {
+          "cluster": "20",
+          "n_cells": 320,
+          "score": 0.14557200693525374,
+          "flagged": true
+        },
+        {
+          "cluster": "11",
+          "n_cells": 379,
+          "score": 0.4074396329536287,
+          "flagged": true
+        },
+        {
+          "cluster": "29",
+          "n_cells": 312,
+          "score": 0.4679307456658437,
+          "flagged": true
+        },
+        {
+          "cluster": "28",
+          "n_cells": 323,
+          "score": 0.5024110327734851,
+          "flagged": true
+        },
+        {
+          "cluster": "7",
+          "n_cells": 2338,
+          "score": 0.7686178001264307,
+          "flagged": true
+        },
+        {
+          "cluster": "8",
+          "n_cells": 1604,
+          "score": 0.7922463876622128,
+          "flagged": true
+        },
+        {
+          "cluster": "12",
+          "n_cells": 82,
+          "score": 1.106716093333756,
+          "flagged": true
+        },
+        {
+          "cluster": "3",
+          "n_cells": 1155,
+          "score": 1.2232966180445053,
+          "flagged": true
+        },
+        {
+          "cluster": "19",
+          "n_cells": 397,
+          "score": 1.3169711609188495,
+          "flagged": true
+        },
+        {
+          "cluster": "6",
+          "n_cells": 1756,
+          "score": 1.4721383779137853,
+          "flagged": true
+        },
+        {
+          "cluster": "2",
+          "n_cells": 528,
+          "score": 1.4876369459594063,
+          "flagged": true
+        },
+        {
+          "cluster": "9",
+          "n_cells": 1829,
+          "score": 1.5026295640253187,
+          "flagged": true
+        },
+        {
+          "cluster": "1",
+          "n_cells": 414,
+          "score": 1.697790589172771,
+          "flagged": true
+        },
+        {
+          "cluster": "18",
+          "n_cells": 909,
+          "score": 1.7362341918856135,
+          "flagged": true
+        },
+        {
+          "cluster": "16",
+          "n_cells": 2171,
+          "score": 1.8018949309453363,
+          "flagged": true
+        },
+        {
+          "cluster": "17",
+          "n_cells": 1744,
+          "score": 1.9658503105300862,
+          "flagged": true
+        }
+      ],
+      "n_cells_flagged": 16261
+    },
+    "against_authors_labels": {
+      "n_flagged": 16261,
+      "n_reference": 16201,
+      "precision": 0.9937273230428633,
+      "recall": 0.997407567434109
+    }
+  },
+  "sex_differences": {
+    "question": "Which genes differ between male and female donors in proximal tubule cells, with donors as the unit of replication?",
+    "cell_key": "is_proximal_tubule",
+    "group": "sex_inferred",
+    "design": "~sample_type + sex_inferred",
+    "n_cells": 16261,
+    "donors_per_group": {
+      "female": 10,
+      "male": 9
+    },
+    "donors_per_stratum": {
+      "CD45/female": 5,
+      "CD45/male": 5,
+      "Total/female": 5,
+      "Total/male": 4
+    },
+    "min_cells_per_donor": 64,
+    "n_genes_tested": 13093,
+    "tested_by_chromosome": {
+      "autosome": 12637,
+      "X": 425,
+      "mitochondrial": 13,
+      "Y": 11,
+      "unknown": 7
+    },
+    "n_significant": 74,
+    "significant_by_chromosome": {
+      "autosome": 47,
+      "X": 16,
+      "Y": 11
+    },
+    "n_significant_large": 40,
+    "y_genes_tested": 11,
+    "y_genes_significant": 11,
+    "xist_log2_fold_change": -10.74388301216391,
+    "autosomal_same_direction_in_both_strata": 1.0,
+    "top_autosomal": [
+      {
+        "gene_symbol": "TAGLN3",
+        "ensembl_id": "ENSG00000144834",
+        "chromosome": "chr3",
+        "base_mean": 100.47572546439585,
+        "log2_fold_change": 1.980615071450671,
+        "p_adj": 2.0658365792058533e-13
+      },
+      {
+        "gene_symbol": "IGSF5",
+        "ensembl_id": "ENSG00000183067",
+        "chromosome": "chr21",
+        "base_mean": 5.609249700026993,
+        "log2_fold_change": 2.3492211248108723,
+        "p_adj": 4.119685253784628e-05
+      },
+      {
+        "gene_symbol": "PCP4",
+        "ensembl_id": "ENSG00000183036",
+        "chromosome": "chr21",
+        "base_mean": 165.3217053819343,
+        "log2_fold_change": 2.9266219490646237,
+        "p_adj": 0.000454900843793826
+      },
+      {
+        "gene_symbol": "WDR81",
+        "ensembl_id": "ENSG00000167716",
+        "chromosome": "chr17",
+        "base_mean": 68.49022359238697,
+        "log2_fold_change": 0.8192579748850517,
+        "p_adj": 0.0009194853771163258
+      },
+      {
+        "gene_symbol": "MIR29B2CHG",
+        "ensembl_id": "ENSG00000203709",
+        "chromosome": "chr1",
+        "base_mean": 37.26054176240833,
+        "log2_fold_change": -1.5547167684433132,
+        "p_adj": 0.0025322185782142297
+      },
+      {
+        "gene_symbol": "DAP",
+        "ensembl_id": "ENSG00000112977",
+        "chromosome": "chr5",
+        "base_mean": 267.3374735773223,
+        "log2_fold_change": 0.3564851911858022,
+        "p_adj": 0.0025322185782142297
+      },
+      {
+        "gene_symbol": "ENDOD1",
+        "ensembl_id": "ENSG00000149218",
+        "chromosome": "chr11",
+        "base_mean": 47.17041770739721,
+        "log2_fold_change": -0.848750399610448,
+        "p_adj": 0.002756365895694916
+      },
+      {
+        "gene_symbol": "NEGR1",
+        "ensembl_id": "ENSG00000172260",
+        "chromosome": "chr1",
+        "base_mean": 8.906246611975732,
+        "log2_fold_change": 1.9931600075543805,
+        "p_adj": 0.0029910480954846125
+      },
+      {
+        "gene_symbol": "DNAH5",
+        "ensembl_id": "ENSG00000039139",
+        "chromosome": "chr5",
+        "base_mean": 21.89060543749263,
+        "log2_fold_change": 2.3866976685007475,
+        "p_adj": 0.003897145400823974
+      },
+      {
+        "gene_symbol": "NRP1",
+        "ensembl_id": "ENSG00000099250",
+        "chromosome": "chr10",
+        "base_mean": 83.03860635037498,
+        "log2_fold_change": -0.706794716671209,
+        "p_adj": 0.003991172470425271
+      },
+      {
+        "gene_symbol": "CMYA5",
+        "ensembl_id": "ENSG00000164309",
+        "chromosome": "chr5",
+        "base_mean": 77.04573269192693,
+        "log2_fold_change": -1.1122794868542967,
+        "p_adj": 0.003991172470425271
+      },
+      {
+        "gene_symbol": "MUC20",
+        "ensembl_id": "ENSG00000176945",
+        "chromosome": "chr3",
+        "base_mean": 11.904750604533486,
+        "log2_fold_change": -1.6852730420345312,
+        "p_adj": 0.004470743668566032
+      },
+      {
+        "gene_symbol": "MLXIPL",
+        "ensembl_id": "ENSG00000009950",
+        "chromosome": "chr7",
+        "base_mean": 93.05513529640366,
+        "log2_fold_change": -0.9097573707751319,
+        "p_adj": 0.005746667260153853
+      },
+      {
+        "gene_symbol": "FGF9",
+        "ensembl_id": "ENSG00000102678",
+        "chromosome": "chr13",
+        "base_mean": 9.322945715493248,
+        "log2_fold_change": -1.8407051436334838,
+        "p_adj": 0.007970665464271583
+      },
+      {
+        "gene_symbol": "ENSG00000265287",
+        "ensembl_id": "ENSG00000265287",
+        "chromosome": "chr17",
+        "base_mean": 11.298915157705244,
+        "log2_fold_change": -2.5577141612374037,
+        "p_adj": 0.008014066389745384
+      }
+    ],
+    "top_sex_chromosome": [
+      {
+        "gene_symbol": "RPS4Y1",
+        "ensembl_id": "ENSG00000129824",
+        "chromosome": "chrY",
+        "base_mean": 1046.734750553256,
+        "log2_fold_change": 13.952814788545805,
+        "p_adj": 6.193498363786192e-107
+      },
+      {
+        "gene_symbol": "EIF1AY",
+        "ensembl_id": "ENSG00000198692",
+        "chromosome": "chrY",
+        "base_mean": 159.02495941353058,
+        "log2_fold_change": 11.24299748772756,
+        "p_adj": 1.2433025898179773e-70
+      },
+      {
+        "gene_symbol": "DDX3Y",
+        "ensembl_id": "ENSG00000067048",
+        "chromosome": "chrY",
+        "base_mean": 60.730147192175885,
+        "log2_fold_change": 9.82309214878905,
+        "p_adj": 7.5317402534384795e-53
+      },
+      {
+        "gene_symbol": "TTTY14",
+        "ensembl_id": "ENSG00000176728",
+        "chromosome": "chrY",
+        "base_mean": 46.42327728069028,
+        "log2_fold_change": 9.454593729670638,
+        "p_adj": 6.170011786081055e-48
+      },
+      {
+        "gene_symbol": "ZFY-AS1",
+        "ensembl_id": "ENSG00000233070",
+        "chromosome": "chrY",
+        "base_mean": 42.92379824255898,
+        "log2_fold_change": 9.355789915588641,
+        "p_adj": 6.211343605432468e-47
+      },
+      {
+        "gene_symbol": "XIST",
+        "ensembl_id": "ENSG00000229807",
+        "chromosome": "chrX",
+        "base_mean": 251.91081996775267,
+        "log2_fold_change": -10.74388301216391,
+        "p_adj": 2.503901287064351e-45
+      },
+      {
+        "gene_symbol": "USP9Y",
+        "ensembl_id": "ENSG00000114374",
+        "chromosome": "chrY",
+        "base_mean": 26.94828930312524,
+        "log2_fold_change": 8.6477755376436,
+        "p_adj": 6.63720651989919e-41
+      },
+      {
+        "gene_symbol": "ZFY",
+        "ensembl_id": "ENSG00000067646",
+        "chromosome": "chrY",
+        "base_mean": 18.46483022721663,
+        "log2_fold_change": 8.101004381219784,
+        "p_adj": 2.9005877701343495e-30
+      },
+      {
+        "gene_symbol": "KDM5D",
+        "ensembl_id": "ENSG00000012817",
+        "chromosome": "chrY",
+        "base_mean": 9.878961965104107,
+        "log2_fold_change": 7.239705343377814,
+        "p_adj": 1.1472418626327688e-23
+      },
+      {
+        "gene_symbol": "TMSB4Y",
+        "ensembl_id": "ENSG00000154620",
+        "chromosome": "chrY",
+        "base_mean": 6.925823061552008,
+        "log2_fold_change": 6.768844219115626,
+        "p_adj": 4.72973528121471e-22
+      },
+      {
+        "gene_symbol": "TTTY9B",
+        "ensembl_id": "ENSG00000131007",
+        "chromosome": "chrY",
+        "base_mean": 6.8958335002221425,
+        "log2_fold_change": 6.729218348284345,
+        "p_adj": 3.654646533505905e-20
+      },
+      {
+        "gene_symbol": "UTY",
+        "ensembl_id": "ENSG00000183878",
+        "chromosome": "chrY",
+        "base_mean": 8.345514854749805,
+        "log2_fold_change": 6.82978772627783,
+        "p_adj": 3.654646533505905e-20
+      },
+      {
+        "gene_symbol": "HAUS7",
+        "ensembl_id": "ENSG00000213397",
+        "chromosome": "chrX",
+        "base_mean": 16.333831235566173,
+        "log2_fold_change": 1.9509692433471415,
+        "p_adj": 7.667804382325749e-07
+      },
+      {
+        "gene_symbol": "JPX",
+        "ensembl_id": "ENSG00000225470",
+        "chromosome": "chrX",
+        "base_mean": 142.33652291360144,
+        "log2_fold_change": -0.9224654793335308,
+        "p_adj": 0.00010136522871326915
+      },
+      {
+        "gene_symbol": "PUDP",
+        "ensembl_id": "ENSG00000130021",
+        "chromosome": "chrX",
+        "base_mean": 41.77201246153014,
+        "log2_fold_change": -0.8414474185138145,
+        "p_adj": 0.0002827861671899062
+      },
+      {
+        "gene_symbol": "ARSD",
+        "ensembl_id": "ENSG00000006756",
+        "chromosome": "chrX",
+        "base_mean": 115.16197050549631,
+        "log2_fold_change": -1.050646877415517,
+        "p_adj": 0.0006854199889878782
+      },
+      {
+        "gene_symbol": "TBC1D8B",
+        "ensembl_id": "ENSG00000133138",
+        "chromosome": "chrX",
+        "base_mean": 98.24971155883755,
+        "log2_fold_change": 1.1338757327051425,
+        "p_adj": 0.0009928853347045677
+      },
+      {
+        "gene_symbol": "EIF1AX",
+        "ensembl_id": "ENSG00000173674",
+        "chromosome": "chrX",
+        "base_mean": 919.5854935407651,
+        "log2_fold_change": -0.4954169508709367,
+        "p_adj": 0.0009939799726829909
+      },
+      {
+        "gene_symbol": "ACE2",
+        "ensembl_id": "ENSG00000130234",
+        "chromosome": "chrX",
+        "base_mean": 196.43364471434302,
+        "log2_fold_change": -0.860607833748491,
+        "p_adj": 0.001667315609677519
+      },
+      {
+        "gene_symbol": "DDX3X",
+        "ensembl_id": "ENSG00000215301",
+        "chromosome": "chrX",
+        "base_mean": 482.0211264454181,
+        "log2_fold_change": -0.46888571381074895,
+        "p_adj": 0.0025322185782142297
+      },
+      {
+        "gene_symbol": "KDM6A",
+        "ensembl_id": "ENSG00000147050",
+        "chromosome": "chrX",
+        "base_mean": 39.508754422012416,
+        "log2_fold_change": -0.8859222812575005,
+        "p_adj": 0.0034094436654071307
+      },
+      {
+        "gene_symbol": "TRAPPC2",
+        "ensembl_id": "ENSG00000196459",
+        "chromosome": "chrX",
+        "base_mean": 47.20862513427289,
+        "log2_fold_change": -0.7279456799041424,
+        "p_adj": 0.004061061482249877
+      },
+      {
+        "gene_symbol": "KDM5C",
+        "ensembl_id": "ENSG00000126012",
+        "chromosome": "chrX",
+        "base_mean": 37.71452343416577,
+        "log2_fold_change": -0.6984765591957399,
+        "p_adj": 0.009381588895986814
+      },
+      {
+        "gene_symbol": "CLTRN",
+        "ensembl_id": "ENSG00000147003",
+        "chromosome": "chrX",
+        "base_mean": 892.693956949314,
+        "log2_fold_change": -0.7096114643402349,
+        "p_adj": 0.010118826198194713
+      },
+      {
+        "gene_symbol": "ZFX",
+        "ensembl_id": "ENSG00000005889",
+        "chromosome": "chrX",
+        "base_mean": 75.37017128773583,
+        "log2_fold_change": -0.5534581662574083,
+        "p_adj": 0.012617481441307445
+      },
+      {
+        "gene_symbol": "EIF2S3",
+        "ensembl_id": "ENSG00000130741",
+        "chromosome": "chrX",
+        "base_mean": 282.2666396313928,
+        "log2_fold_change": -0.3100493619332494,
+        "p_adj": 0.012738533250122828
+      },
+      {
+        "gene_symbol": "ZRSR2",
+        "ensembl_id": "ENSG00000169249",
+        "chromosome": "chrX",
+        "base_mean": 38.858908821569365,
+        "log2_fold_change": -0.8005112840878399,
+        "p_adj": 0.01933125276710149
+      }
+    ],
+    "permutation_autosomal_hits": [
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0,
+      3,
+      85,
+      7,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      7,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      17,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      61,
+      1,
+      15,
+      0,
+      0,
+      244,
+      1,
+      2,
+      0,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      21,
+      5,
+      0,
+      0,
+      1,
+      0,
+      43,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      6,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      13,
+      1,
+      0,
+      0,
+      0,
+      38,
+      5,
+      8,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      3
+    ],
+    "cell_level_hits": 3060,
+    "cell_level_hits_shuffled": [
+      3655,
+      3977,
+      2983,
+      1272,
+      5753
+    ],
+    "alpha": 0.05,
+    "note": "log2_fold_change > 0 means higher in males. A gene is 'significant' at Benjamini-Hochberg adjusted p < 0.05. permutation_autosomal_hits: number of autosomal genes significant when sex is shuffled between donors (one number per shuffle). cell_level_hits: the same comparison with a cell-level Wilcoxon test."
+  },
+  "sensitivity": [
+    {
+      "variant": "default",
+      "n_cells_after_qc": 21720,
+      "n_clusters": 30,
+      "n_cells_tested": 16261,
+      "n_genes_tested": 13093,
+      "n_significant": 74,
+      "Y": 11,
+      "X": 16,
+      "autosome": 47,
+      "shared_with_default": 74,
+      "jaccard_with_default": 1.0,
+      "log2fc_spearman_with_default": 1.0
+    },
+    {
+      "variant": "no mitochondrial filter",
+      "n_cells_after_qc": 27611,
+      "n_clusters": 29,
+      "n_cells_tested": 21077,
+      "n_genes_tested": 13470,
+      "n_significant": 73,
+      "Y": 12,
+      "X": 15,
+      "autosome": 46,
+      "shared_with_default": 64,
+      "jaccard_with_default": 0.7710843373493976,
+      "log2fc_spearman_with_default": 0.9398509425009802
+    },
+    {
+      "variant": "no doublet removal",
+      "n_cells_after_qc": 21797,
+      "n_clusters": 29,
+      "n_cells_tested": 16312,
+      "n_genes_tested": 13100,
+      "n_significant": 75,
+      "Y": 11,
+      "X": 16,
+      "autosome": 48,
+      "shared_with_default": 74,
+      "jaccard_with_default": 0.9866666666666667,
+      "log2fc_spearman_with_default": 0.9991107204423552
+    },
+    {
+      "variant": "1,000 variable genes",
+      "n_cells_after_qc": 21720,
+      "n_clusters": 28,
+      "n_cells_tested": 16251,
+      "n_genes_tested": 13091,
+      "n_significant": 73,
+      "Y": 11,
+      "X": 16,
+      "autosome": 46,
+      "shared_with_default": 73,
+      "jaccard_with_default": 0.9864864864864865,
+      "log2fc_spearman_with_default": 0.9997489411336108
+    },
+    {
+      "variant": "4,000 variable genes",
+      "n_cells_after_qc": 21720,
+      "n_clusters": 33,
+      "n_cells_tested": 16316,
+      "n_genes_tested": 13130,
+      "n_significant": 73,
+      "Y": 11,
+      "X": 16,
+      "autosome": 46,
+      "shared_with_default": 72,
+      "jaccard_with_default": 0.96,
+      "log2fc_spearman_with_default": 0.9922368936937924
+    },
+    {
+      "variant": "20 principal components",
+      "n_cells_after_qc": 21720,
+      "n_clusters": 26,
+      "n_cells_tested": 16329,
+      "n_genes_tested": 13210,
+      "n_significant": 66,
+      "Y": 11,
+      "X": 16,
+      "autosome": 39,
+      "shared_with_default": 64,
+      "jaccard_with_default": 0.8421052631578947,
+      "log2fc_spearman_with_default": 0.9726114292781
+    },
+    {
+      "variant": "Leiden resolution 0.5",
+      "n_cells_after_qc": 21720,
+      "n_clusters": 20,
+      "n_cells_tested": 16283,
+      "n_genes_tested": 13096,
+      "n_significant": 73,
+      "Y": 11,
+      "X": 16,
+      "autosome": 46,
+      "shared_with_default": 73,
+      "jaccard_with_default": 0.9864864864864865,
+      "log2fc_spearman_with_default": 0.9999013508919349
+    },
+    {
+      "variant": "Leiden resolution 2.0",
+      "n_cells_after_qc": 21720,
+      "n_clusters": 44,
+      "n_cells_tested": 16256,
+      "n_genes_tested": 13092,
+      "n_significant": 74,
+      "Y": 11,
+      "X": 16,
+      "autosome": 47,
+      "shared_with_default": 74,
+      "jaccard_with_default": 1.0,
+      "log2fc_spearman_with_default": 0.9999534173551633
+    },
+    {
+      "variant": "cells chosen by authors' labels",
+      "n_cells_after_qc": 21720,
+      "n_clusters": 30,
+      "n_cells_tested": 16201,
+      "n_genes_tested": 13033,
+      "n_significant": 102,
+      "Y": 11,
+      "X": 20,
+      "autosome": 71,
+      "shared_with_default": 73,
+      "jaccard_with_default": 0.7087378640776699,
+      "log2fc_spearman_with_default": 0.9772426573105033
+    },
+    {
+      "variant": "no adjustment for sample type",
+      "n_cells_after_qc": 21720,
+      "n_clusters": 30,
+      "n_cells_tested": 16261,
+      "n_genes_tested": 13093,
+      "n_significant": 50,
+      "Y": 11,
+      "X": 13,
+      "autosome": 26,
+      "shared_with_default": 49,
+      "jaccard_with_default": 0.6533333333333333,
+      "log2fc_spearman_with_default": 0.9738142998900213
+    },
+    {
+      "variant": "sex as recorded in the file",
+      "n_cells_after_qc": 21720,
+      "n_clusters": 30,
+      "n_cells_tested": 16261,
+      "n_genes_tested": 13093,
+      "n_significant": 88,
+      "Y": 3,
+      "X": 11,
+      "autosome": 74,
+      "shared_with_default": 23,
+      "jaccard_with_default": 0.16546762589928057,
+      "log2fc_spearman_with_default": 0.5673480645477511
+    }
+  ],
+  "markers": {
+    "groupby": "leiden",
+    "method": "wilcoxon",
+    "markers": [
+      {
+        "cluster": "0",
+        "gene_symbol": "TMEM213",
+        "ensembl_id": "ENSG00000214128",
+        "log2_fold_change": 7.243552207946777,
+        "p_adj": 2.3594224821200987e-215,
+        "pct_in": 0.9831932773109243,
+        "pct_out": 0.07026166736881524
+      },
+      {
+        "cluster": "0",
+        "gene_symbol": "ATP6V0D2",
+        "ensembl_id": "ENSG00000147614",
+        "log2_fold_change": 7.602171897888184,
+        "p_adj": 4.615524928411281e-213,
+        "pct_in": 0.9775910364145658,
+        "pct_out": 0.02822637270046342
+      },
+      {
+        "cluster": "0",
+        "gene_symbol": "ATP6V1G3",
+        "ensembl_id": "ENSG00000151418",
+        "log2_fold_change": 8.263648986816406,
+        "p_adj": 5.890040616275742e-213,
+        "pct_in": 0.9775910364145658,
+        "pct_out": 0.013153583298225904
+      },
+      {
+        "cluster": "0",
+        "gene_symbol": "LGALS3",
+        "ensembl_id": "ENSG00000131981",
+        "log2_fold_change": 4.7366743087768555,
+        "p_adj": 1.6120034187673812e-210,
+        "pct_in": 0.988795518207283,
+        "pct_out": 0.3534147825679914
+      },
+      {
+        "cluster": "0",
+        "gene_symbol": "SLC26A7",
+        "ensembl_id": "ENSG00000147606",
+        "log2_fold_change": 9.428518295288086,
+        "p_adj": 6.056864459248049e-209,
+        "pct_in": 0.9607843137254902,
+        "pct_out": 0.014885549782333942
+      },
+      {
+        "cluster": "1",
+        "gene_symbol": "APOE",
+        "ensembl_id": "ENSG00000130203",
+        "log2_fold_change": 4.048811912536621,
+        "p_adj": 1.0292144625336219e-248,
+        "pct_in": 1.0,
+        "pct_out": 0.7472542945649113
+      },
+      {
+        "cluster": "1",
+        "gene_symbol": "ITM2B",
+        "ensembl_id": "ENSG00000136156",
+        "log2_fold_change": 2.876002073287964,
+        "p_adj": 2.959512689323476e-231,
+        "pct_in": 1.0,
+        "pct_out": 0.8841171500985637
+      },
+      {
+        "cluster": "1",
+        "gene_symbol": "UGT2B7",
+        "ensembl_id": "ENSG00000171234",
+        "log2_fold_change": 3.9746310710906982,
+        "p_adj": 4.95325381818277e-229,
+        "pct_in": 1.0,
+        "pct_out": 0.6308551581714071
+      },
+      {
+        "cluster": "1",
+        "gene_symbol": "DPEP1",
+        "ensembl_id": "ENSG00000015413",
+        "log2_fold_change": 3.7887890338897705,
+        "p_adj": 1.1509259635676866e-217,
+        "pct_in": 0.9782608695652174,
+        "pct_out": 0.48080352952220035
+      },
+      {
+        "cluster": "1",
+        "gene_symbol": "TMBIM6",
+        "ensembl_id": "ENSG00000139644",
+        "log2_fold_change": 2.8090953826904297,
+        "p_adj": 4.2442361918554024e-216,
+        "pct_in": 0.9903381642512077,
+        "pct_out": 0.7612879001220314
+      },
+      {
+        "cluster": "2",
+        "gene_symbol": "FTL",
+        "ensembl_id": "ENSG00000087086",
+        "log2_fold_change": 1.912521481513977,
+        "p_adj": 9.173106474093823e-225,
+        "pct_in": 1.0,
+        "pct_out": 0.9940543601359003
+      },
+      {
+        "cluster": "2",
+        "gene_symbol": "FTH1",
+        "ensembl_id": "ENSG00000167996",
+        "log2_fold_change": 1.455896019935608,
+        "p_adj": 5.105841313062641e-204,
+        "pct_in": 1.0,
+        "pct_out": 0.9934881087202718
+      },
+      {
+        "cluster": "2",
+        "gene_symbol": "FABP1",
+        "ensembl_id": "ENSG00000163586",
+        "log2_fold_change": 3.085273504257202,
+        "p_adj": 1.8297832456289907e-186,
+        "pct_in": 0.9867424242424242,
+        "pct_out": 0.5701679879199698
+      },
+      {
+        "cluster": "2",
+        "gene_symbol": "HPD",
+        "ensembl_id": "ENSG00000158104",
+        "log2_fold_change": 2.363447666168213,
+        "p_adj": 2.4844634802098262e-169,
+        "pct_in": 0.990530303030303,
+        "pct_out": 0.6632219705549264
+      },
+      {
+        "cluster": "2",
+        "gene_symbol": "LAMTOR5",
+        "ensembl_id": "ENSG00000134248",
+        "log2_fold_change": 1.6052074432373047,
+        "p_adj": 7.686114535505302e-161,
+        "pct_in": 0.9981060606060606,
+        "pct_out": 0.8649018497546244
+      },
+      {
+        "cluster": "3",
+        "gene_symbol": "SUCLG1",
+        "ensembl_id": "ENSG00000163541",
+        "log2_fold_change": 1.6969425678253174,
+        "p_adj": 0.0,
+        "pct_in": 0.9991341991341991,
+        "pct_out": 0.850230974957452
+      },
+      {
+        "cluster": "3",
+        "gene_symbol": "FABP1",
+        "ensembl_id": "ENSG00000163586",
+        "log2_fold_change": 2.700263261795044,
+        "p_adj": 5.155644445167521e-294,
+        "pct_in": 0.9896103896103896,
+        "pct_out": 0.5573061026015074
+      },
+      {
+        "cluster": "3",
+        "gene_symbol": "LAMTOR5",
+        "ensembl_id": "ENSG00000134248",
+        "log2_fold_change": 1.4612363576889038,
+        "p_adj": 3.471231132228285e-291,
+        "pct_in": 0.9974025974025974,
+        "pct_out": 0.8608801361536591
+      },
+      {
+        "cluster": "3",
+        "gene_symbol": "MIOX",
+        "ensembl_id": "ENSG00000100253",
+        "log2_fold_change": 2.168818950653076,
+        "p_adj": 2.8886424675925875e-267,
+        "pct_in": 1.0,
+        "pct_out": 0.7605640651592511
+      },
+      {
+        "cluster": "3",
+        "gene_symbol": "MT1H",
+        "ensembl_id": "ENSG00000205358",
+        "log2_fold_change": 2.4746716022491455,
+        "p_adj": 2.4190487170713953e-266,
+        "pct_in": 0.9939393939393939,
+        "pct_out": 0.688013615365913
+      },
+      {
+        "cluster": "4",
+        "gene_symbol": "HSD11B2",
+        "ensembl_id": "ENSG00000176387",
+        "log2_fold_change": 5.838893413543701,
+        "p_adj": 5.043838694545725e-240,
+        "pct_in": 0.9626168224299065,
+        "pct_out": 0.10966560210407665
+      },
+      {
+        "cluster": "4",
+        "gene_symbol": "EPCAM",
+        "ensembl_id": "ENSG00000119888",
+        "log2_fold_change": 4.624861717224121,
+        "p_adj": 4.56836110144484e-233,
+        "pct_in": 0.9626168224299065,
+        "pct_out": 0.33228442607552133
+      },
+      {
+        "cluster": "4",
+        "gene_symbol": "WFDC2",
+        "ensembl_id": "ENSG00000101443",
+        "log2_fold_change": 6.6100172996521,
+        "p_adj": 1.468553429002373e-218,
+        "pct_in": 0.9252336448598131,
+        "pct_out": 0.06072703362765358
+      },
+      {
+        "cluster": "4",
+        "gene_symbol": "CDH16",
+        "ensembl_id": "ENSG00000166589",
+        "log2_fold_change": 4.20196533203125,
+        "p_adj": 1.9953749527185332e-218,
+        "pct_in": 0.9532710280373832,
+        "pct_out": 0.2557768175840691
+      },
+      {
+        "cluster": "4",
+        "gene_symbol": "CLU",
+        "ensembl_id": "ENSG00000120885",
+        "log2_fold_change": 5.0639777183532715,
+        "p_adj": 2.178812318184314e-217,
+        "pct_in": 0.9509345794392523,
+        "pct_out": 0.1620796543302649
+      },
+      {
+        "cluster": "5",
+        "gene_symbol": "SOST",
+        "ensembl_id": "ENSG00000167941",
+        "log2_fold_change": 13.017504692077637,
+        "p_adj": 1.0047185369576182e-22,
+        "pct_in": 1.0,
+        "pct_out": 0.0011069089567383083
+      },
+      {
+        "cluster": "5",
+        "gene_symbol": "CRHBP",
+        "ensembl_id": "ENSG00000145708",
+        "log2_fold_change": 10.388778686523438,
+        "p_adj": 1.0047185369576182e-22,
+        "pct_in": 1.0,
+        "pct_out": 0.015035513329028687
+      },
+      {
+        "cluster": "5",
+        "gene_symbol": "EMCN",
+        "ensembl_id": "ENSG00000164035",
+        "log2_fold_change": 9.9262113571167,
+        "p_adj": 1.0047185369576182e-22,
+        "pct_in": 1.0,
+        "pct_out": 0.020523936906189467
+      },
+      {
+        "cluster": "5",
+        "gene_symbol": "IGFBP5",
+        "ensembl_id": "ENSG00000115461",
+        "log2_fold_change": 10.500410079956055,
+        "p_adj": 1.0047185369576182e-22,
+        "pct_in": 1.0,
+        "pct_out": 0.057835992989576604
+      },
+      {
+        "cluster": "5",
+        "gene_symbol": "PLAT",
+        "ensembl_id": "ENSG00000104368",
+        "log2_fold_change": 9.744994163513184,
+        "p_adj": 1.0047185369576182e-22,
+        "pct_in": 1.0,
+        "pct_out": 0.01978599760169726
+      },
+      {
+        "cluster": "6",
+        "gene_symbol": "ALDH6A1",
+        "ensembl_id": "ENSG00000119711",
+        "log2_fold_change": 1.846628189086914,
+        "p_adj": 0.0,
+        "pct_in": 0.9920273348519362,
+        "pct_out": 0.795381687036666
+      },
+      {
+        "cluster": "6",
+        "gene_symbol": "DCXR",
+        "ensembl_id": "ENSG00000169738",
+        "log2_fold_change": 2.097425699234009,
+        "p_adj": 0.0,
+        "pct_in": 0.9971526195899773,
+        "pct_out": 0.8199759567220998
+      },
+      {
+        "cluster": "6",
+        "gene_symbol": "PCK1",
+        "ensembl_id": "ENSG00000124253",
+        "log2_fold_change": 2.3673019409179688,
+        "p_adj": 0.0,
+        "pct_in": 0.9977220956719818,
+        "pct_out": 0.7636746143057503
+      },
+      {
+        "cluster": "6",
+        "gene_symbol": "BHMT",
+        "ensembl_id": "ENSG00000145692",
+        "log2_fold_change": 1.9859395027160645,
+        "p_adj": 0.0,
+        "pct_in": 0.9869020501138952,
+        "pct_out": 0.7266579843718693
+      },
+      {
+        "cluster": "6",
+        "gene_symbol": "GLYATL1",
+        "ensembl_id": "ENSG00000166840",
+        "log2_fold_change": 1.8560773134231567,
+        "p_adj": 0.0,
+        "pct_in": 0.9595671981776766,
+        "pct_out": 0.6445602083750751
+      },
+      {
+        "cluster": "7",
+        "gene_symbol": "DCXR",
+        "ensembl_id": "ENSG00000169738",
+        "log2_fold_change": 2.5005955696105957,
+        "p_adj": 0.0,
+        "pct_in": 0.9995722840034217,
+        "pct_out": 0.8143638427406872
+      },
+      {
+        "cluster": "7",
+        "gene_symbol": "BBOX1",
+        "ensembl_id": "ENSG00000129151",
+        "log2_fold_change": 2.0488619804382324,
+        "p_adj": 0.0,
+        "pct_in": 0.9970059880239521,
+        "pct_out": 0.7223196780518006
+      },
+      {
+        "cluster": "7",
+        "gene_symbol": "GLYATL1",
+        "ensembl_id": "ENSG00000166840",
+        "log2_fold_change": 2.0904059410095215,
+        "p_adj": 0.0,
+        "pct_in": 0.979469632164243,
+        "pct_out": 0.6327004437106594
+      },
+      {
+        "cluster": "7",
+        "gene_symbol": "GRHPR",
+        "ensembl_id": "ENSG00000137106",
+        "log2_fold_change": 1.7752158641815186,
+        "p_adj": 0.0,
+        "pct_in": 0.9781864841745082,
+        "pct_out": 0.7376431740790425
+      },
+      {
+        "cluster": "7",
+        "gene_symbol": "AGXT",
+        "ensembl_id": "ENSG00000172482",
+        "log2_fold_change": 2.9727888107299805,
+        "p_adj": 0.0,
+        "pct_in": 0.8545765611633875,
+        "pct_out": 0.2912496130430296
+      },
+      {
+        "cluster": "8",
+        "gene_symbol": "KRT19",
+        "ensembl_id": "ENSG00000171345",
+        "log2_fold_change": 5.193645477294922,
+        "p_adj": 0.0,
+        "pct_in": 0.8379052369077307,
+        "pct_out": 0.11150328097037185
+      },
+      {
+        "cluster": "8",
+        "gene_symbol": "DCXR",
+        "ensembl_id": "ENSG00000169738",
+        "log2_fold_change": 2.471909999847412,
+        "p_adj": 0.0,
+        "pct_in": 0.9918952618453866,
+        "pct_out": 0.8217339431298469
+      },
+      {
+        "cluster": "8",
+        "gene_symbol": "ADIRF",
+        "ensembl_id": "ENSG00000148671",
+        "log2_fold_change": 2.18369722366333,
+        "p_adj": 0.0,
+        "pct_in": 0.9600997506234414,
+        "pct_out": 0.7223105985285345
+      },
+      {
+        "cluster": "8",
+        "gene_symbol": "PCK1",
+        "ensembl_id": "ENSG00000124253",
+        "log2_fold_change": 2.474782943725586,
+        "p_adj": 0.0,
+        "pct_in": 0.9962593516209476,
+        "pct_out": 0.7655597534301054
+      },
+      {
+        "cluster": "8",
+        "gene_symbol": "PEBP1",
+        "ensembl_id": "ENSG00000089220",
+        "log2_fold_change": 1.323583722114563,
+        "p_adj": 0.0,
+        "pct_in": 1.0,
+        "pct_out": 0.919467090872937
+      },
+      {
+        "cluster": "9",
+        "gene_symbol": "FABP1",
+        "ensembl_id": "ENSG00000163586",
+        "log2_fold_change": 2.533437490463257,
+        "p_adj": 0.0,
+        "pct_in": 0.9781301257517769,
+        "pct_out": 0.5437132371424263
+      },
+      {
+        "cluster": "9",
+        "gene_symbol": "GSTA1",
+        "ensembl_id": "ENSG00000243955",
+        "log2_fold_change": 2.038954257965088,
+        "p_adj": 0.0,
+        "pct_in": 0.9928922908693275,
+        "pct_out": 0.7344527675833291
+      },
+      {
+        "cluster": "9",
+        "gene_symbol": "PRODH2",
+        "ensembl_id": "ENSG00000250799",
+        "log2_fold_change": 2.0355165004730225,
+        "p_adj": 0.0,
+        "pct_in": 0.8802624384909786,
+        "pct_out": 0.49786335528631037
+      },
+      {
+        "cluster": "9",
+        "gene_symbol": "APOE",
+        "ensembl_id": "ENSG00000130203",
+        "log2_fold_change": 2.1455652713775635,
+        "p_adj": 0.0,
+        "pct_in": 0.9901585565882997,
+        "pct_out": 0.73017947815595
+      },
+      {
+        "cluster": "9",
+        "gene_symbol": "ASS1",
+        "ensembl_id": "ENSG00000130707",
+        "log2_fold_change": 1.7760967016220093,
+        "p_adj": 0.0,
+        "pct_in": 0.9781301257517769,
+        "pct_out": 0.6929767231411191
+      },
+      {
+        "cluster": "10",
+        "gene_symbol": "SLC12A1",
+        "ensembl_id": "ENSG00000074803",
+        "log2_fold_change": 8.453557968139648,
+        "p_adj": 0.0,
+        "pct_in": 0.9868247694334651,
+        "pct_out": 0.08658938027765851
+      },
+      {
+        "cluster": "10",
+        "gene_symbol": "ATP1A1",
+        "ensembl_id": "ENSG00000163399",
+        "log2_fold_change": 3.7414612770080566,
+        "p_adj": 0.0,
+        "pct_in": 0.9934123847167325,
+        "pct_out": 0.6598444730690329
+      },
+      {
+        "cluster": "10",
+        "gene_symbol": "KNG1",
+        "ensembl_id": "ENSG00000113889",
+        "log2_fold_change": 7.472599983215332,
+        "p_adj": 0.0,
+        "pct_in": 0.9789196310935442,
+        "pct_out": 0.0741853919183245
+      },
+      {
+        "cluster": "10",
+        "gene_symbol": "UMOD",
+        "ensembl_id": "ENSG00000169344",
+        "log2_fold_change": 8.735956192016602,
+        "p_adj": 0.0,
+        "pct_in": 0.9762845849802372,
+        "pct_out": 0.1752778970468966
+      },
+      {
+        "cluster": "10",
+        "gene_symbol": "ATP1B1",
+        "ensembl_id": "ENSG00000143153",
+        "log2_fold_change": 3.843662738800049,
+        "p_adj": 0.0,
+        "pct_in": 0.9986824769433466,
+        "pct_out": 0.7321692667334574
+      },
+      {
+        "cluster": "11",
+        "gene_symbol": "TXN",
+        "ensembl_id": "ENSG00000136810",
+        "log2_fold_change": 2.019735097885132,
+        "p_adj": 2.307081720315215e-156,
+        "pct_in": 0.9920844327176781,
+        "pct_out": 0.8835106133733189
+      },
+      {
+        "cluster": "11",
+        "gene_symbol": "ACAT1",
+        "ensembl_id": "ENSG00000075239",
+        "log2_fold_change": 2.146232843399048,
+        "p_adj": 5.0559081161139276e-151,
+        "pct_in": 0.9841688654353562,
+        "pct_out": 0.8135045218124737
+      },
+      {
+        "cluster": "11",
+        "gene_symbol": "PEBP1",
+        "ensembl_id": "ENSG00000089220",
+        "log2_fold_change": 1.5276646614074707,
+        "p_adj": 3.764580639895885e-141,
+        "pct_in": 1.0,
+        "pct_out": 0.9240897802352279
+      },
+      {
+        "cluster": "11",
+        "gene_symbol": "FBP1",
+        "ensembl_id": "ENSG00000165140",
+        "log2_fold_change": 2.1208293437957764,
+        "p_adj": 2.3434050040541023e-140,
+        "pct_in": 0.978891820580475,
+        "pct_out": 0.7933086547022163
+      },
+      {
+        "cluster": "11",
+        "gene_symbol": "HSPD1",
+        "ensembl_id": "ENSG00000144381",
+        "log2_fold_change": 1.6582800149917603,
+        "p_adj": 9.611696959082774e-123,
+        "pct_in": 0.9815303430079155,
+        "pct_out": 0.8896958905393374
+      },
+      {
+        "cluster": "12",
+        "gene_symbol": "NEAT1",
+        "ensembl_id": "ENSG00000245532",
+        "log2_fold_change": 8.320013046264648,
+        "p_adj": 6.20658919672858e-51,
+        "pct_in": 1.0,
+        "pct_out": 0.27021905906275995
+      },
+      {
+        "cluster": "12",
+        "gene_symbol": "MALAT1",
+        "ensembl_id": "ENSG00000251562",
+        "log2_fold_change": 8.709765434265137,
+        "p_adj": 6.20658919672858e-51,
+        "pct_in": 1.0,
+        "pct_out": 0.5966817635641002
+      },
+      {
+        "cluster": "12",
+        "gene_symbol": "ACSM2B",
+        "ensembl_id": "ENSG00000066813",
+        "log2_fold_change": 4.91208028793335,
+        "p_adj": 6.20658919672858e-51,
+        "pct_in": 1.0,
+        "pct_out": 0.5797208614474536
+      },
+      {
+        "cluster": "12",
+        "gene_symbol": "ACSM2A",
+        "ensembl_id": "ENSG00000183747",
+        "log2_fold_change": 4.533045768737793,
+        "p_adj": 1.791164987736409e-50,
+        "pct_in": 1.0,
+        "pct_out": 0.57311211757094
+      },
+      {
+        "cluster": "12",
+        "gene_symbol": "SLC5A12",
+        "ensembl_id": "ENSG00000148942",
+        "log2_fold_change": 4.67275333404541,
+        "p_adj": 4.246062078481597e-49,
+        "pct_in": 1.0,
+        "pct_out": 0.4811904981976153
+      },
+      {
+        "cluster": "13",
+        "gene_symbol": "TIMP3",
+        "ensembl_id": "ENSG00000100234",
+        "log2_fold_change": 7.722826957702637,
+        "p_adj": 1.0459084461793384e-144,
+        "pct_in": 0.9875518672199171,
+        "pct_out": 0.1202104381023325
+      },
+      {
+        "cluster": "13",
+        "gene_symbol": "VIM",
+        "ensembl_id": "ENSG00000026025",
+        "log2_fold_change": 5.112259864807129,
+        "p_adj": 2.017689947669644e-128,
+        "pct_in": 0.970954356846473,
+        "pct_out": 0.34252060151776154
+      },
+      {
+        "cluster": "13",
+        "gene_symbol": "CAV1",
+        "ensembl_id": "ENSG00000105974",
+        "log2_fold_change": 8.933265686035156,
+        "p_adj": 9.03771933891315e-127,
+        "pct_in": 0.9128630705394191,
+        "pct_out": 0.015550072163508543
+      },
+      {
+        "cluster": "13",
+        "gene_symbol": "UTRN",
+        "ensembl_id": "ENSG00000152818",
+        "log2_fold_change": 4.897716045379639,
+        "p_adj": 1.4877934118989485e-118,
+        "pct_in": 0.9377593360995851,
+        "pct_out": 0.14651520089389636
+      },
+      {
+        "cluster": "13",
+        "gene_symbol": "A2M",
+        "ensembl_id": "ENSG00000175899",
+        "log2_fold_change": 6.604874134063721,
+        "p_adj": 4.040134326093549e-118,
+        "pct_in": 0.9045643153526971,
+        "pct_out": 0.03589552586247032
+      },
+      {
+        "cluster": "14",
+        "gene_symbol": "IGFBP2",
+        "ensembl_id": "ENSG00000115457",
+        "log2_fold_change": 7.27388858795166,
+        "p_adj": 2.5004844307059647e-43,
+        "pct_in": 0.9864864864864865,
+        "pct_out": 0.055298900489697864
+      },
+      {
+        "cluster": "14",
+        "gene_symbol": "CCN2",
+        "ensembl_id": "ENSG00000118523",
+        "log2_fold_change": 9.00935173034668,
+        "p_adj": 9.784930324827548e-42,
+        "pct_in": 0.9594594594594594,
+        "pct_out": 0.026240413933290217
+      },
+      {
+        "cluster": "14",
+        "gene_symbol": "IGFBP7",
+        "ensembl_id": "ENSG00000163453",
+        "log2_fold_change": 5.840115070343018,
+        "p_adj": 9.784930324827548e-42,
+        "pct_in": 0.9864864864864865,
+        "pct_out": 0.4721888570636607
+      },
+      {
+        "cluster": "14",
+        "gene_symbol": "BCAM",
+        "ensembl_id": "ENSG00000187244",
+        "log2_fold_change": 5.8865275382995605,
+        "p_adj": 2.8816333287105495e-41,
+        "pct_in": 0.9594594594594594,
+        "pct_out": 0.20447195786750438
+      },
+      {
+        "cluster": "14",
+        "gene_symbol": "VIM",
+        "ensembl_id": "ENSG00000026025",
+        "log2_fold_change": 4.839417457580566,
+        "p_adj": 3.65555451561307e-38,
+        "pct_in": 0.9864864864864865,
+        "pct_out": 0.3473159013212603
+      },
+      {
+        "cluster": "15",
+        "gene_symbol": "IFI27",
+        "ensembl_id": "ENSG00000165949",
+        "log2_fold_change": 8.547818183898926,
+        "p_adj": 5.783057324878403e-178,
+        "pct_in": 0.979933110367893,
+        "pct_out": 0.02721628308669063
+      },
+      {
+        "cluster": "15",
+        "gene_symbol": "CAVIN2",
+        "ensembl_id": "ENSG00000168497",
+        "log2_fold_change": 9.137067794799805,
+        "p_adj": 1.8267470289026515e-171,
+        "pct_in": 0.9531772575250836,
+        "pct_out": 0.020540591008823116
+      },
+      {
+        "cluster": "15",
+        "gene_symbol": "NHERF2",
+        "ensembl_id": "ENSG00000065054",
+        "log2_fold_change": 7.309510231018066,
+        "p_adj": 9.547259978690288e-170,
+        "pct_in": 0.959866220735786,
+        "pct_out": 0.06535642593716447
+      },
+      {
+        "cluster": "15",
+        "gene_symbol": "HLA-E",
+        "ensembl_id": "ENSG00000204592",
+        "log2_fold_change": 5.265258312225342,
+        "p_adj": 9.547259978690288e-170,
+        "pct_in": 0.9966555183946488,
+        "pct_out": 0.37085103403202463
+      },
+      {
+        "cluster": "15",
+        "gene_symbol": "RNASE1",
+        "ensembl_id": "ENSG00000129538",
+        "log2_fold_change": 7.4873785972595215,
+        "p_adj": 9.547259978690288e-170,
+        "pct_in": 0.9698996655518395,
+        "pct_out": 0.031277718127071565
+      },
+      {
+        "cluster": "16",
+        "gene_symbol": "GPX3",
+        "ensembl_id": "ENSG00000211445",
+        "log2_fold_change": 3.5026700496673584,
+        "p_adj": 0.0,
+        "pct_in": 1.0,
+        "pct_out": 0.7939536549184102
+      },
+      {
+        "cluster": "16",
+        "gene_symbol": "UGT2B7",
+        "ensembl_id": "ENSG00000171234",
+        "log2_fold_change": 3.0423340797424316,
+        "p_adj": 0.0,
+        "pct_in": 0.9981575310916628,
+        "pct_out": 0.5978822446160929
+      },
+      {
+        "cluster": "16",
+        "gene_symbol": "SLC7A8",
+        "ensembl_id": "ENSG00000092068",
+        "log2_fold_change": 2.8905279636383057,
+        "p_adj": 0.0,
+        "pct_in": 0.921234454168586,
+        "pct_out": 0.3101437413678449
+      },
+      {
+        "cluster": "16",
+        "gene_symbol": "PDK4",
+        "ensembl_id": "ENSG00000004799",
+        "log2_fold_change": 2.9844369888305664,
+        "p_adj": 0.0,
+        "pct_in": 0.9207738369415016,
+        "pct_out": 0.41362729551383703
+      },
+      {
+        "cluster": "16",
+        "gene_symbol": "PAH",
+        "ensembl_id": "ENSG00000171759",
+        "log2_fold_change": 2.4656689167022705,
+        "p_adj": 0.0,
+        "pct_in": 0.9714417319207739,
+        "pct_out": 0.5025320988285846
+      },
+      {
+        "cluster": "17",
+        "gene_symbol": "UGT2B7",
+        "ensembl_id": "ENSG00000171234",
+        "log2_fold_change": 2.737440586090088,
+        "p_adj": 0.0,
+        "pct_in": 0.9971330275229358,
+        "pct_out": 0.6065278334000801
+      },
+      {
+        "cluster": "17",
+        "gene_symbol": "CUBN",
+        "ensembl_id": "ENSG00000107611",
+        "log2_fold_change": 2.5712249279022217,
+        "p_adj": 0.0,
+        "pct_in": 0.9965596330275229,
+        "pct_out": 0.5775430516619944
+      },
+      {
+        "cluster": "17",
+        "gene_symbol": "APOE",
+        "ensembl_id": "ENSG00000130203",
+        "log2_fold_change": 2.7146735191345215,
+        "p_adj": 0.0,
+        "pct_in": 0.9994266055045872,
+        "pct_out": 0.7304765718862635
+      },
+      {
+        "cluster": "17",
+        "gene_symbol": "LRP2",
+        "ensembl_id": "ENSG00000081479",
+        "log2_fold_change": 2.5452871322631836,
+        "p_adj": 0.0,
+        "pct_in": 0.9879587155963303,
+        "pct_out": 0.505356427713256
+      },
+      {
+        "cluster": "17",
+        "gene_symbol": "SLC13A3",
+        "ensembl_id": "ENSG00000158296",
+        "log2_fold_change": 2.5909523963928223,
+        "p_adj": 0.0,
+        "pct_in": 0.9243119266055045,
+        "pct_out": 0.32969563476171404
+      },
+      {
+        "cluster": "18",
+        "gene_symbol": "GATM",
+        "ensembl_id": "ENSG00000171766",
+        "log2_fold_change": 2.4573233127593994,
+        "p_adj": 0.0,
+        "pct_in": 1.0,
+        "pct_out": 0.7935707077987603
+      },
+      {
+        "cluster": "18",
+        "gene_symbol": "ASS1",
+        "ensembl_id": "ENSG00000130707",
+        "log2_fold_change": 2.5206098556518555,
+        "p_adj": 0.0,
+        "pct_in": 1.0,
+        "pct_out": 0.7046273605304887
+      },
+      {
+        "cluster": "18",
+        "gene_symbol": "ALB",
+        "ensembl_id": "ENSG00000163631",
+        "log2_fold_change": 3.659494638442993,
+        "p_adj": 0.0,
+        "pct_in": 0.9867986798679867,
+        "pct_out": 0.4626880015376484
+      },
+      {
+        "cluster": "18",
+        "gene_symbol": "PAH",
+        "ensembl_id": "ENSG00000171759",
+        "log2_fold_change": 2.489100933074951,
+        "p_adj": 9.0437577223874e-298,
+        "pct_in": 0.9955995599559956,
+        "pct_out": 0.5299120657344674
+      },
+      {
+        "cluster": "18",
+        "gene_symbol": "ALDOB",
+        "ensembl_id": "ENSG00000136872",
+        "log2_fold_change": 2.766702890396118,
+        "p_adj": 1.0786656215537873e-288,
+        "pct_in": 1.0,
+        "pct_out": 0.7822305511508337
+      },
+      {
+        "cluster": "19",
+        "gene_symbol": "NEAT1",
+        "ensembl_id": "ENSG00000245532",
+        "log2_fold_change": 6.50506067276001,
+        "p_adj": 3.1517767381415677e-236,
+        "pct_in": 1.0,
+        "pct_out": 0.2594381653613469
+      },
+      {
+        "cluster": "19",
+        "gene_symbol": "ACSM2A",
+        "ensembl_id": "ENSG00000183747",
+        "log2_fold_change": 3.1515510082244873,
+        "p_adj": 1.7542214833883577e-188,
+        "pct_in": 0.9773299748110831,
+        "pct_out": 0.5672278760024387
+      },
+      {
+        "cluster": "19",
+        "gene_symbol": "CYP4A11",
+        "ensembl_id": "ENSG00000187048",
+        "log2_fold_change": 3.9033565521240234,
+        "p_adj": 4.658864490364642e-174,
+        "pct_in": 0.9143576826196473,
+        "pct_out": 0.2985508605730901
+      },
+      {
+        "cluster": "19",
+        "gene_symbol": "LINC00671",
+        "ensembl_id": "ENSG00000213373",
+        "log2_fold_change": 3.6143181324005127,
+        "p_adj": 1.0989746498230676e-173,
+        "pct_in": 0.9319899244332494,
+        "pct_out": 0.3854054307555222
+      },
+      {
+        "cluster": "19",
+        "gene_symbol": "PKHD1",
+        "ensembl_id": "ENSG00000170927",
+        "log2_fold_change": 4.340093612670898,
+        "p_adj": 6.412962151533089e-173,
+        "pct_in": 0.8916876574307305,
+        "pct_out": 0.1666744829526802
+      },
+      {
+        "cluster": "20",
+        "gene_symbol": "SPINT2",
+        "ensembl_id": "ENSG00000167642",
+        "log2_fold_change": 3.486088514328003,
+        "p_adj": 1.0907670838098174e-147,
+        "pct_in": 0.9625,
+        "pct_out": 0.30957943925233644
+      },
+      {
+        "cluster": "20",
+        "gene_symbol": "CLDN3",
+        "ensembl_id": "ENSG00000165215",
+        "log2_fold_change": 5.4044718742370605,
+        "p_adj": 7.465231778870005e-146,
+        "pct_in": 0.878125,
+        "pct_out": 0.07696261682242991
+      },
+      {
+        "cluster": "20",
+        "gene_symbol": "TPM1",
+        "ensembl_id": "ENSG00000140416",
+        "log2_fold_change": 3.441362142562866,
+        "p_adj": 5.759861862355775e-144,
+        "pct_in": 0.96875,
+        "pct_out": 0.5216822429906542
+      },
+      {
+        "cluster": "20",
+        "gene_symbol": "LAPTM4A",
+        "ensembl_id": "ENSG00000068697",
+        "log2_fold_change": 2.6137070655822754,
+        "p_adj": 2.4172050574147445e-140,
+        "pct_in": 0.965625,
+        "pct_out": 0.5619158878504673
+      },
+      {
+        "cluster": "20",
+        "gene_symbol": "CLU",
+        "ensembl_id": "ENSG00000120885",
+        "log2_fold_change": 4.265103340148926,
+        "p_adj": 3.985437913434924e-140,
+        "pct_in": 0.925,
+        "pct_out": 0.16644859813084112
+      },
+      {
+        "cluster": "21",
+        "gene_symbol": "CKB",
+        "ensembl_id": "ENSG00000166165",
+        "log2_fold_change": 4.558979034423828,
+        "p_adj": 0.0,
+        "pct_in": 0.9759547383309759,
+        "pct_out": 0.38828344358254413
+      },
+      {
+        "cluster": "21",
+        "gene_symbol": "DEFB1",
+        "ensembl_id": "ENSG00000164825",
+        "log2_fold_change": 5.561344623565674,
+        "p_adj": 0.0,
+        "pct_in": 0.9801980198019802,
+        "pct_out": 0.2856327035644601
+      },
+      {
+        "cluster": "21",
+        "gene_symbol": "GNAS",
+        "ensembl_id": "ENSG00000087460",
+        "log2_fold_change": 2.447197914123535,
+        "p_adj": 0.0,
+        "pct_in": 0.983026874115983,
+        "pct_out": 0.8151620425450912
+      },
+      {
+        "cluster": "21",
+        "gene_symbol": "S100A6",
+        "ensembl_id": "ENSG00000197956",
+        "log2_fold_change": 4.588015079498291,
+        "p_adj": 0.0,
+        "pct_in": 0.9759547383309759,
+        "pct_out": 0.2890115642697378
+      },
+      {
+        "cluster": "21",
+        "gene_symbol": "GSTM3",
+        "ensembl_id": "ENSG00000134202",
+        "log2_fold_change": 4.337136745452881,
+        "p_adj": 1.2180982070322888e-276,
+        "pct_in": 0.8642149929278642,
+        "pct_out": 0.20039975253414552
+      },
+      {
+        "cluster": "22",
+        "gene_symbol": "KRT7",
+        "ensembl_id": "ENSG00000135480",
+        "log2_fold_change": 8.815605163574219,
+        "p_adj": 1.4636294854753058e-58,
+        "pct_in": 1.0,
+        "pct_out": 0.06422824378063442
+      },
+      {
+        "cluster": "22",
+        "gene_symbol": "ATP6V1G3",
+        "ensembl_id": "ENSG00000151418",
+        "log2_fold_change": 8.283295631408691,
+        "p_adj": 4.327817456010113e-58,
+        "pct_in": 1.0,
+        "pct_out": 0.024784981041339128
+      },
+      {
+        "cluster": "22",
+        "gene_symbol": "WFDC2",
+        "ensembl_id": "ENSG00000101443",
+        "log2_fold_change": 7.856394290924072,
+        "p_adj": 7.836818552929738e-58,
+        "pct_in": 1.0,
+        "pct_out": 0.07375381485249237
+      },
+      {
+        "cluster": "22",
+        "gene_symbol": "CD9",
+        "ensembl_id": "ENSG00000010278",
+        "log2_fold_change": 6.38531494140625,
+        "p_adj": 1.5548824081577824e-57,
+        "pct_in": 1.0,
+        "pct_out": 0.173818551743272
+      },
+      {
+        "cluster": "22",
+        "gene_symbol": "LGALS3",
+        "ensembl_id": "ENSG00000131981",
+        "log2_fold_change": 4.975942134857178,
+        "p_adj": 5.746715832942123e-57,
+        "pct_in": 1.0,
+        "pct_out": 0.3610931286414501
+      },
+      {
+        "cluster": "23",
+        "gene_symbol": "NKG7",
+        "ensembl_id": "ENSG00000105374",
+        "log2_fold_change": 10.91918659210205,
+        "p_adj": 0.0,
+        "pct_in": 0.9986541049798116,
+        "pct_out": 0.015683844210325596
+      },
+      {
+        "cluster": "23",
+        "gene_symbol": "B2M",
+        "ensembl_id": "ENSG00000166710",
+        "log2_fold_change": 5.756972312927246,
+        "p_adj": 0.0,
+        "pct_in": 1.0,
+        "pct_out": 0.7082042236735472
+      },
+      {
+        "cluster": "23",
+        "gene_symbol": "HLA-A",
+        "ensembl_id": "ENSG00000206503",
+        "log2_fold_change": 4.83449649810791,
+        "p_adj": 0.0,
+        "pct_in": 0.9986541049798116,
+        "pct_out": 0.44162654335701007
+      },
+      {
+        "cluster": "23",
+        "gene_symbol": "CCL4",
+        "ensembl_id": "ENSG00000275302",
+        "log2_fold_change": 9.178472518920898,
+        "p_adj": 0.0,
+        "pct_in": 0.9663526244952894,
+        "pct_out": 0.029079467988749583
+      },
+      {
+        "cluster": "23",
+        "gene_symbol": "CST7",
+        "ensembl_id": "ENSG00000077984",
+        "log2_fold_change": 8.858893394470215,
+        "p_adj": 0.0,
+        "pct_in": 0.955585464333782,
+        "pct_out": 0.013443295037421938
+      },
+      {
+        "cluster": "24",
+        "gene_symbol": "LST1",
+        "ensembl_id": "ENSG00000204482",
+        "log2_fold_change": 9.045429229736328,
+        "p_adj": 8.981715634456328e-301,
+        "pct_in": 0.9979166666666667,
+        "pct_out": 0.023870056497175142
+      },
+      {
+        "cluster": "24",
+        "gene_symbol": "CTSS",
+        "ensembl_id": "ENSG00000163131",
+        "log2_fold_change": 8.22236156463623,
+        "p_adj": 1.3503083953193732e-300,
+        "pct_in": 0.9958333333333333,
+        "pct_out": 0.059887005649717516
+      },
+      {
+        "cluster": "24",
+        "gene_symbol": "AIF1",
+        "ensembl_id": "ENSG00000204472",
+        "log2_fold_change": 8.400867462158203,
+        "p_adj": 8.11248179375306e-297,
+        "pct_in": 0.9958333333333333,
+        "pct_out": 0.03225047080979284
+      },
+      {
+        "cluster": "24",
+        "gene_symbol": "FCER1G",
+        "ensembl_id": "ENSG00000158869",
+        "log2_fold_change": 7.689741611480713,
+        "p_adj": 1.2267618103253762e-294,
+        "pct_in": 0.9958333333333333,
+        "pct_out": 0.04416195856873823
+      },
+      {
+        "cluster": "24",
+        "gene_symbol": "TYROBP",
+        "ensembl_id": "ENSG00000011600",
+        "log2_fold_change": 7.325377941131592,
+        "p_adj": 9.671000167489583e-291,
+        "pct_in": 1.0,
+        "pct_out": 0.053578154425612055
+      },
+      {
+        "cluster": "25",
+        "gene_symbol": "CD74",
+        "ensembl_id": "ENSG00000019582",
+        "log2_fold_change": 7.627784252166748,
+        "p_adj": 0.0,
+        "pct_in": 1.0,
+        "pct_out": 0.2799565812449856
+      },
+      {
+        "cluster": "25",
+        "gene_symbol": "HLA-DPB1",
+        "ensembl_id": "ENSG00000223865",
+        "log2_fold_change": 8.154281616210938,
+        "p_adj": 0.0,
+        "pct_in": 1.0,
+        "pct_out": 0.11940157628958421
+      },
+      {
+        "cluster": "25",
+        "gene_symbol": "HLA-DRA",
+        "ensembl_id": "ENSG00000204287",
+        "log2_fold_change": 8.259618759155273,
+        "p_adj": 0.0,
+        "pct_in": 0.9981167608286252,
+        "pct_out": 0.21983104440983528
+      },
+      {
+        "cluster": "25",
+        "gene_symbol": "HLA-DPA1",
+        "ensembl_id": "ENSG00000231389",
+        "log2_fold_change": 8.48955249786377,
+        "p_adj": 0.0,
+        "pct_in": 0.9962335216572504,
+        "pct_out": 0.09745622728774364
+      },
+      {
+        "cluster": "25",
+        "gene_symbol": "HLA-DRB1",
+        "ensembl_id": "ENSG00000196126",
+        "log2_fold_change": 7.830575466156006,
+        "p_adj": 0.0,
+        "pct_in": 0.992467043314501,
+        "pct_out": 0.18712539525225352
+      },
+      {
+        "cluster": "26",
+        "gene_symbol": "RPS3",
+        "ensembl_id": "ENSG00000149273",
+        "log2_fold_change": 2.6461246013641357,
+        "p_adj": 0.0,
+        "pct_in": 0.9953125,
+        "pct_out": 0.9619070208728653
+      },
+      {
+        "cluster": "26",
+        "gene_symbol": "RPL28",
+        "ensembl_id": "ENSG00000108107",
+        "log2_fold_change": 2.412663698196411,
+        "p_adj": 0.0,
+        "pct_in": 1.0,
+        "pct_out": 0.9743358633776091
+      },
+      {
+        "cluster": "26",
+        "gene_symbol": "BTG1",
+        "ensembl_id": "ENSG00000133639",
+        "log2_fold_change": 4.485233783721924,
+        "p_adj": 0.0,
+        "pct_in": 0.9859375,
+        "pct_out": 0.6792694497153701
+      },
+      {
+        "cluster": "26",
+        "gene_symbol": "RPS27",
+        "ensembl_id": "ENSG00000177954",
+        "log2_fold_change": 2.144624948501587,
+        "p_adj": 0.0,
+        "pct_in": 1.0,
+        "pct_out": 0.9863851992409867
+      },
+      {
+        "cluster": "26",
+        "gene_symbol": "RPS12",
+        "ensembl_id": "ENSG00000112306",
+        "log2_fold_change": 1.8453997373580933,
+        "p_adj": 0.0,
+        "pct_in": 1.0,
+        "pct_out": 0.9905123339658444
+      },
+      {
+        "cluster": "27",
+        "gene_symbol": "CD37",
+        "ensembl_id": "ENSG00000104894",
+        "log2_fold_change": 6.2342729568481445,
+        "p_adj": 1.508100269237489e-33,
+        "pct_in": 0.9264705882352942,
+        "pct_out": 0.07902272307408091
+      },
+      {
+        "cluster": "27",
+        "gene_symbol": "CD74",
+        "ensembl_id": "ENSG00000019582",
+        "log2_fold_change": 5.5553998947143555,
+        "p_adj": 3.766921912126623e-33,
+        "pct_in": 0.9852941176470589,
+        "pct_out": 0.2953999630519121
+      },
+      {
+        "cluster": "27",
+        "gene_symbol": "RPL10",
+        "ensembl_id": "ENSG00000147403",
+        "log2_fold_change": 1.8950995206832886,
+        "p_adj": 1.1435877425926596e-31,
+        "pct_in": 1.0,
+        "pct_out": 0.9911786440051727
+      },
+      {
+        "cluster": "27",
+        "gene_symbol": "RPLP1",
+        "ensembl_id": "ENSG00000137818",
+        "log2_fold_change": 1.572357416152954,
+        "p_adj": 3.5576313000106235e-30,
+        "pct_in": 1.0,
+        "pct_out": 0.9941344910400887
+      },
+      {
+        "cluster": "27",
+        "gene_symbol": "CXCR4",
+        "ensembl_id": "ENSG00000121966",
+        "log2_fold_change": 5.319455623626709,
+        "p_adj": 3.6395359200847176e-30,
+        "pct_in": 0.9264705882352942,
+        "pct_out": 0.09786624792167005
+      },
+      {
+        "cluster": "28",
+        "gene_symbol": "IL32",
+        "ensembl_id": "ENSG00000008517",
+        "log2_fold_change": 3.758017063140869,
+        "p_adj": 1.554119073707422e-147,
+        "pct_in": 0.9690402476780186,
+        "pct_out": 0.4290788428284339
+      },
+      {
+        "cluster": "28",
+        "gene_symbol": "S100A11",
+        "ensembl_id": "ENSG00000163191",
+        "log2_fold_change": 2.547400712966919,
+        "p_adj": 9.472922445708341e-99,
+        "pct_in": 0.934984520123839,
+        "pct_out": 0.5681637612749451
+      },
+      {
+        "cluster": "28",
+        "gene_symbol": "TMSB10",
+        "ensembl_id": "ENSG00000034510",
+        "log2_fold_change": 2.6746983528137207,
+        "p_adj": 1.7331615411976033e-89,
+        "pct_in": 0.9380804953560371,
+        "pct_out": 0.6973874842267608
+      },
+      {
+        "cluster": "28",
+        "gene_symbol": "KRT18",
+        "ensembl_id": "ENSG00000111057",
+        "log2_fold_change": 2.188593626022339,
+        "p_adj": 5.678824677289282e-89,
+        "pct_in": 0.9164086687306502,
+        "pct_out": 0.5657335140440248
+      },
+      {
+        "cluster": "28",
+        "gene_symbol": "VIM",
+        "ensembl_id": "ENSG00000026025",
+        "log2_fold_change": 3.4498794078826904,
+        "p_adj": 1.8520952443594136e-86,
+        "pct_in": 0.8390092879256966,
+        "pct_out": 0.34210403327569283
+      },
+      {
+        "cluster": "29",
+        "gene_symbol": "AKR7A3",
+        "ensembl_id": "ENSG00000162482",
+        "log2_fold_change": 2.234438896179199,
+        "p_adj": 5.345444547498855e-113,
+        "pct_in": 0.9871794871794872,
+        "pct_out": 0.6701700298953662
+      },
+      {
+        "cluster": "29",
+        "gene_symbol": "ATP5F1D",
+        "ensembl_id": "ENSG00000099624",
+        "log2_fold_change": 1.4292551279067993,
+        "p_adj": 2.7030530236585064e-109,
+        "pct_in": 0.9967948717948718,
+        "pct_out": 0.8894338565022422
+      },
+      {
+        "cluster": "29",
+        "gene_symbol": "PCK1",
+        "ensembl_id": "ENSG00000124253",
+        "log2_fold_change": 2.629599094390869,
+        "p_adj": 4.3142868464048975e-108,
+        "pct_in": 0.9967948717948718,
+        "pct_out": 0.7794749626307922
+      },
+      {
+        "cluster": "29",
+        "gene_symbol": "ASRGL1",
+        "ensembl_id": "ENSG00000162174",
+        "log2_fold_change": 2.544215202331543,
+        "p_adj": 4.467680784455353e-108,
+        "pct_in": 0.9615384615384616,
+        "pct_out": 0.47720478325859494
+      },
+      {
+        "cluster": "29",
+        "gene_symbol": "GCAT",
+        "ensembl_id": "ENSG00000100116",
+        "log2_fold_change": 2.8834328651428223,
+        "p_adj": 4.361115594719487e-106,
+        "pct_in": 0.9198717948717948,
+        "pct_out": 0.3493553811659193
+      }
+    ]
+  },
+  "annotation": {
+    "key": "marker_annotation",
+    "method": "cluster-mean marker-gene score, standardised across clusters",
+    "clusters": [
+      {
+        "cluster": "7",
+        "n_cells": 2338,
+        "label": "kidney loop of Henle descending limb epithelial cell",
+        "score": 1.03133980908743,
+        "runner_up": "epithelial cell of proximal tubule",
+        "margin": 0.6430073749009011
+      },
+      {
+        "cluster": "16",
+        "n_cells": 2171,
+        "label": "epithelial cell of proximal tubule",
+        "score": 1.5712841005488267,
+        "runner_up": "kidney loop of Henle descending limb epithelial cell",
+        "margin": 1.4142845459414761
+      },
+      {
+        "cluster": "9",
+        "n_cells": 1829,
+        "label": "epithelial cell of proximal tubule",
+        "score": 1.228668887336869,
+        "runner_up": "kidney loop of Henle descending limb epithelial cell",
+        "margin": 1.262571183633953
+      },
+      {
+        "cluster": "6",
+        "n_cells": 1756,
+        "label": "epithelial cell of proximal tubule",
+        "score": 1.1937609247543475,
+        "runner_up": "kidney loop of Henle descending limb epithelial cell",
+        "margin": 0.3953691047983816
+      },
+      {
+        "cluster": "17",
+        "n_cells": 1744,
+        "label": "epithelial cell of proximal tubule",
+        "score": 1.7589891060153953,
+        "runner_up": "kidney loop of Henle descending limb epithelial cell",
+        "margin": 1.8571955756673713
+      },
+      {
+        "cluster": "8",
+        "n_cells": 1604,
+        "label": "kidney loop of Henle descending limb epithelial cell",
+        "score": 1.2508987782399004,
+        "runner_up": "epithelial cell of proximal tubule",
+        "margin": 0.8355150562956638
+      },
+      {
+        "cluster": "3",
+        "n_cells": 1155,
+        "label": "epithelial cell of proximal tubule",
+        "score": 0.9088733900185351,
+        "runner_up": "kidney loop of Henle descending limb epithelial cell",
+        "margin": 0.5324567353265505
+      },
+      {
+        "cluster": "18",
+        "n_cells": 909,
+        "label": "epithelial cell of proximal tubule",
+        "score": 1.4961121274463924,
+        "runner_up": "kidney loop of Henle descending limb epithelial cell",
+        "margin": 1.4128502056860404
+      },
+      {
+        "cluster": "10",
+        "n_cells": 759,
+        "label": "kidney loop of Henle cortical thick ascending limb epithelial cell",
+        "score": 4.903330643079798,
+        "runner_up": "kidney distal convoluted tubule epithelial cell",
+        "margin": 2.8993788553373343
+      },
+      {
+        "cluster": "23",
+        "n_cells": 743,
+        "label": "natural killer cell",
+        "score": 5.335423276517162,
+        "runner_up": "T cell",
+        "margin": 3.9254915614424886
+      },
+      {
+        "cluster": "21",
+        "n_cells": 707,
+        "label": "kidney distal convoluted tubule epithelial cell",
+        "score": 2.0523602469389264,
+        "runner_up": "kidney loop of Henle cortical thick ascending limb epithelial cell",
+        "margin": 0.01901241104789886
+      },
+      {
+        "cluster": "26",
+        "n_cells": 640,
+        "label": "T cell",
+        "score": 5.117965060859262,
+        "runner_up": "natural killer cell",
+        "margin": 4.6384262834860195
+      },
+      {
+        "cluster": "25",
+        "n_cells": 531,
+        "label": "mononuclear phagocyte",
+        "score": 4.27393001747102,
+        "runner_up": "kidney connecting tubule epithelial cell",
+        "margin": 3.604826057635103
+      },
+      {
+        "cluster": "2",
+        "n_cells": 528,
+        "label": "epithelial cell of proximal tubule",
+        "score": 1.2115045255260655,
+        "runner_up": "kidney loop of Henle descending limb epithelial cell",
+        "margin": 1.3069997470562549
+      },
+      {
+        "cluster": "24",
+        "n_cells": 480,
+        "label": "mononuclear phagocyte",
+        "score": 3.042303936255621,
+        "runner_up": "kidney connecting tubule epithelial cell",
+        "margin": 2.4229365494321136
+      },
+      {
+        "cluster": "4",
+        "n_cells": 428,
+        "label": "renal principal cell",
+        "score": 5.2190481775666,
+        "runner_up": "kidney connecting tubule epithelial cell",
+        "margin": 0.8912576349014634
+      },
+      {
+        "cluster": "1",
+        "n_cells": 414,
+        "label": "epithelial cell of proximal tubule",
+        "score": 1.4520998072916966,
+        "runner_up": "renal principal cell",
+        "margin": 1.3182196263324673
+      },
+      {
+        "cluster": "19",
+        "n_cells": 397,
+        "label": "epithelial cell of proximal tubule",
+        "score": 1.0161170841677607,
+        "runner_up": "kidney loop of Henle descending limb epithelial cell",
+        "margin": 0.513424805749256
+      },
+      {
+        "cluster": "11",
+        "n_cells": 379,
+        "label": "kidney loop of Henle descending limb epithelial cell",
+        "score": 1.0659861685885383,
+        "runner_up": "epithelial cell of proximal tubule",
+        "margin": 1.0911500772196738
+      },
+      {
+        "cluster": "0",
+        "n_cells": 357,
+        "label": "renal alpha-intercalated cell",
+        "score": 4.724096329155249,
+        "runner_up": "kidney connecting tubule epithelial cell",
+        "margin": 2.0109729198904343
+      },
+      {
+        "cluster": "28",
+        "n_cells": 323,
+        "label": "kidney loop of Henle descending limb epithelial cell",
+        "score": 1.5718127683916112,
+        "runner_up": "epithelial cell of proximal tubule",
+        "margin": 1.4882482707484097
+      },
+      {
+        "cluster": "20",
+        "n_cells": 320,
+        "label": "kidney loop of Henle descending limb epithelial cell",
+        "score": 2.2487037028497117,
+        "runner_up": "parietal epithelial cell",
+        "margin": 2.213677780454906
+      },
+      {
+        "cluster": "29",
+        "n_cells": 312,
+        "label": "kidney loop of Henle descending limb epithelial cell",
+        "score": 1.3115924174312548,
+        "runner_up": "epithelial cell of proximal tubule",
+        "margin": 1.2675028214132433
+      },
+      {
+        "cluster": "15",
+        "n_cells": 299,
+        "label": "kidney capillary endothelial cell",
+        "score": 3.1149881810932474,
+        "runner_up": "podocyte",
+        "margin": 0.899067181533483
+      },
+      {
+        "cluster": "13",
+        "n_cells": 241,
+        "label": "mesangial cell",
+        "score": 4.988939940621804,
+        "runner_up": "podocyte",
+        "margin": 3.105953391304279
+      },
+      {
+        "cluster": "22",
+        "n_cells": 94,
+        "label": "renal beta-intercalated cell",
+        "score": 5.352770873113802,
+        "runner_up": "kidney distal convoluted tubule epithelial cell",
+        "margin": 3.7931178640352305
+      },
+      {
+        "cluster": "12",
+        "n_cells": 82,
+        "label": "epithelial cell of proximal tubule",
+        "score": 0.7754056862838417,
+        "runner_up": "kidney loop of Henle descending limb epithelial cell",
+        "margin": 0.7635552055351361
+      },
+      {
+        "cluster": "14",
+        "n_cells": 74,
+        "label": "parietal epithelial cell",
+        "score": 5.31353632970381,
+        "runner_up": "podocyte",
+        "margin": 2.035620474714928
+      },
+      {
+        "cluster": "27",
+        "n_cells": 68,
+        "label": "B cell",
+        "score": 5.352272423082004,
+        "runner_up": "T cell",
+        "margin": 5.475055967095948
+      },
+      {
+        "cluster": "5",
+        "n_cells": 38,
+        "label": "kidney capillary endothelial cell",
+        "score": 4.094701695312861,
+        "runner_up": "podocyte",
+        "margin": 1.5011838890701843
+      }
+    ],
+    "cells_per_label": {
+      "epithelial cell of proximal tubule": 10985,
+      "kidney loop of Henle descending limb epithelial cell": 5276,
+      "mononuclear phagocyte": 1011,
+      "kidney loop of Henle cortical thick ascending limb epithelial cell": 759,
+      "natural killer cell": 743,
+      "kidney distal convoluted tubule epithelial cell": 707,
+      "T cell": 640,
+      "renal principal cell": 428,
+      "renal alpha-intercalated cell": 357,
+      "kidney capillary endothelial cell": 337,
+      "mesangial cell": 241,
+      "renal beta-intercalated cell": 94,
+      "parietal epithelial cell": 74,
+      "B cell": 68
+    },
+    "markers_missing": {}
+  },
+  "annotation_vs_authors": {
+    "prediction_key": "marker_annotation",
+    "reference_key": "cell_type",
+    "n_cells": 21621,
+    "accuracy": 0.6950187317885389,
+    "balanced_accuracy": 0.6406719024268406,
+    "macro_f1": 0.5980976068001177,
+    "majority_class_accuracy": 0.7493177928865455,
+    "adjusted_rand_index": 0.5260651706866374,
+    "normalised_mutual_information": 0.7705884086461996,
+    "per_label": [
+      {
+        "label": "B cell",
+        "support": 65,
+        "precision": 0.9264705882352942,
+        "recall": 0.9692307692307692,
+        "f1": 0.9473684210526315
+      },
+      {
+        "label": "T cell",
+        "support": 936,
+        "precision": 1.0,
+        "recall": 0.6837606837606838,
+        "f1": 0.8121827411167513
+      },
+      {
+        "label": "epithelial cell of proximal tubule",
+        "support": 16201,
+        "precision": 0.9998179335457442,
+        "recall": 0.677921115980495,
+        "f1": 0.8079894063120724
+      },
+      {
+        "label": "kidney capillary endothelial cell",
+        "support": 467,
+        "precision": 0.9762611275964391,
+        "recall": 0.7044967880085653,
+        "f1": 0.818407960199005
+      },
+      {
+        "label": "kidney connecting tubule epithelial cell",
+        "support": 110,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "label": "kidney cortex collecting duct epithelial cell",
+        "support": 26,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "label": "kidney distal convoluted tubule epithelial cell",
+        "support": 69,
+        "precision": 0.0014144271570014145,
+        "recall": 0.014492753623188406,
+        "f1": 0.002577319587628866
+      },
+      {
+        "label": "kidney loop of Henle cortical thick ascending limb epithelial cell",
+        "support": 760,
+        "precision": 0.9815546772068511,
+        "recall": 0.9802631578947368,
+        "f1": 0.9809084924292297
+      },
+      {
+        "label": "kidney loop of Henle descending limb epithelial cell",
+        "support": 688,
+        "precision": 0.00019316206297083252,
+        "recall": 0.0014534883720930232,
+        "f1": 0.00034100596760443307
+      },
+      {
+        "label": "mesangial cell",
+        "support": 101,
+        "precision": 0.4190871369294606,
+        "recall": 1.0,
+        "f1": 0.5906432748538012
+      },
+      {
+        "label": "mononuclear phagocyte",
+        "support": 999,
+        "precision": 0.9871414441147379,
+        "recall": 0.998998998998999,
+        "f1": 0.9930348258706467
+      },
+      {
+        "label": "natural killer cell",
+        "support": 464,
+        "precision": 0.6244952893674294,
+        "recall": 1.0,
+        "f1": 0.7688483844241922
+      },
+      {
+        "label": "parietal epithelial cell",
+        "support": 61,
+        "precision": 0.8243243243243243,
+        "recall": 1.0,
+        "f1": 0.9037037037037037
+      },
+      {
+        "label": "podocyte",
+        "support": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "label": "renal alpha-intercalated cell",
+        "support": 201,
+        "precision": 0.5630252100840336,
+        "recall": 1.0,
+        "f1": 0.7204301075268817
+      },
+      {
+        "label": "renal beta-intercalated cell",
+        "support": 104,
+        "precision": 0.9893617021276596,
+        "recall": 0.8942307692307693,
+        "f1": 0.9393939393939394
+      },
+      {
+        "label": "renal principal cell",
+        "support": 359,
+        "precision": 0.8107476635514018,
+        "recall": 0.9665738161559888,
+        "f1": 0.8818297331639136
+      }
+    ],
+    "note": "Balanced accuracy is the mean recall over reference labels; macro-F1 is the mean F1 over reference labels. Both weight a rare cell type like a common one."
+  },
+  "clusters_vs_authors": {
+    "prediction_key": "leiden",
+    "reference_key": "cell_type",
+    "n_cells": 21621,
+    "accuracy": null,
+    "balanced_accuracy": null,
+    "macro_f1": null,
+    "majority_class_accuracy": 0.7493177928865455,
+    "adjusted_rand_index": 0.08934150376475665,
+    "normalised_mutual_information": 0.5072728315840389,
+    "per_label": [],
+    "note": "No shared label names: only grouping agreement (ARI, NMI) is reported."
+  },
+  "embedding_comparison": {
+    "task": "15-nearest-neighbour label transfer to held-out donors (cell_type)",
+    "n_cells": 21621,
+    "n_folds": 5,
+    "k": 15,
+    "majority_class_accuracy": 0.7493177928865455,
+    "scores": [
+      {
+        "embedding": "PCA of highly variable genes",
+        "n_dims": 50,
+        "accuracy": 0.9901022154386938,
+        "balanced_accuracy": 0.8854818737275284,
+        "macro_f1": 0.8810811147037256,
+        "macro_f1_sd": 0.055909706888775675,
+        "donor_knn_accuracy": 0.6613940150779335
+      },
+      {
+        "embedding": "Geneformer zero-shot",
+        "n_dims": 256,
+        "accuracy": 0.9326118125896119,
+        "balanced_accuracy": 0.47197843226161995,
+        "macro_f1": 0.49300963790725816,
+        "macro_f1_sd": 0.032592818962211216,
+        "donor_knn_accuracy": 0.4466490911613709
+      }
+    ],
+    "foundation_model": {
+      "model": "Geneformer V1 (6 layers, 256-d, about 10M parameters)",
+      "repository": "https://huggingface.co/ctheodoris/Geneformer",
+      "revision": "1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5",
+      "subfolder": "Geneformer-V1-10M",
+      "licence": "Apache-2.0",
+      "use": "zero-shot cell embeddings: mean of second-to-last layer over the cell's genes",
+      "input": "rank value encoding, up to 2048 genes per cell",
+      "n_cells": 21720,
+      "n_dims": 256,
+      "from_cache": true,
+      "device": "mps",
+      "count_coverage": 0.9735,
+      "genes_in_vocabulary": 17040,
+      "median_tokens_per_cell": 2048
+    },
+    "note": "Every cell is predicted once, by donors other than its own. accuracy, balanced_accuracy and macro_f1 are computed on those pooled predictions; macro_f1_sd is the spread of macro-F1 over the donor folds. The PCA was fitted on this dataset (without labels); the foundation model is used as pretrained, with no training on it."
+  },
+  "provenance": {
+    "dataset": {
+      "name": "Living donor kidney",
+      "source": "CZ CELLxGENE Discover",
+      "collection_id": "dc3a5256-5c39-4a21-ac0c-4ede3e7b2323",
+      "dataset_id": "0bae7ebf-eb54-46a6-be9a-3461cecefa4c",
+      "dataset_version_id": "a305d1c6-2e04-42af-8643-ff300cfafacf",
+      "url": "https://datasets.cellxgene.cziscience.com/a305d1c6-2e04-42af-8643-ff300cfafacf.h5ad",
+      "sha256": "b4b31a4bf1c7448ec818f8831553d69a10fffdbd4cbdbccdd4fa6374f86c2565",
+      "licence": "CC BY 4.0 (all data on CZ CELLxGENE Discover)",
+      "publication_doi": "10.1038/s41467-022-35297-z",
+      "organism": "Homo sapiens",
+      "tissue": "cortex of kidney (biopsies from healthy living donors)",
+      "assay": "10x 3' v3 (droplet, whole cells)",
+      "n_cells": 27675,
+      "n_donors": 19,
+      "label_column": "cell_type",
+      "donor_column": "donor_id"
+    },
+    "seed": 0,
+    "environment": {
+      "python": "3.12.12",
+      "platform": "macOS-26.7.3-arm64-arm-64bit",
+      "packages": {
+        "single-cell-omics-mcp": "0.1.0",
+        "scanpy": "1.12.6",
+        "anndata": "0.13.5",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "pandas": "3.1.2",
+        "scikit-learn": "1.9.1",
+        "igraph": "1.0.0",
+        "leidenalg": "0.12.0",
+        "pydeseq2": "0.7.0",
+        "scikit-image": "0.26.0",
+        "torch": "2.15.0",
+        "transformers": "5.26.0",
+        "mcp": "2.3.0",
+        "anthropic": "2.17.0"
+      }
+    },
+    "steps": [
+      {
+        "index": 1,
+        "step": "load_dataset",
+        "parameters": {
+          "dataset_version_id": "a305d1c6-2e04-42af-8643-ff300cfafacf",
+          "sha256": "b4b31a4bf1c7448ec818f8831553d69a10fffdbd4cbdbccdd4fa6374f86c2565"
+        },
+        "result": {
+          "n_cells": 27675,
+          "n_genes": 26791
+        },
+        "started_utc": "2026-12-07T13:47:54+00:00",
+        "seconds": 5.19
+      },
+      {
+        "index": 2,
+        "step": "check_donor_sex",
+        "parameters": {
+          "xist_present_cpm": 10.0,
+          "y_present_cpm": 50.0
+        },
+        "result": {
+          "mismatched": [
+            "HKB26",
+            "HKB27"
+          ],
+          "inferred": {
+            "HKB10": "female",
+            "HKB11": "female",
+            "HKB13": "female",
+            "HKB14": "male",
+            "HKB15": "male",
+            "HKB16": "female",
+            "HKB17": "female",
+            "HKB18": "female",
+            "HKB19": "male",
+            "HKB21": "male",
+            "HKB23": "male",
+            "HKB24": "female",
+            "HKB26": "male",
+            "HKB27": "female",
+            "HKB28": "male",
+            "HKB31": "female",
+            "HKB32": "male",
+            "HKB33": "female",
+            "HKB34": "male"
+          }
+        },
+        "started_utc": "2026-12-07T13:47:59+00:00",
+        "seconds": 0.22
+      },
+      {
+        "index": 3,
+        "step": "run_qc",
+        "parameters": {
+          "min_genes": 200,
+          "min_counts": 500,
+          "max_pct_mt": 40.0,
+          "min_cells_per_gene": 3
+        },
+        "result": {
+          "n_cells_before": 27675,
+          "n_cells_after": 21797,
+          "n_genes_before": 26791,
+          "n_genes_after": 22626,
+          "removed_low_genes": 0,
+          "removed_low_counts": 0,
+          "removed_high_mt": 5878,
+          "n_doublets_removed": 0,
+          "median_genes_per_cell": 2125.0,
+          "median_counts_per_cell": 7110.0,
+          "median_pct_mt": 24.02120018005371
+        },
+        "started_utc": "2026-12-07T13:47:59+00:00",
+        "seconds": 1.05
+      },
+      {
+        "index": 4,
+        "step": "remove_doublets",
+        "parameters": {
+          "method": "scrublet",
+          "batch_key": "donor_id",
+          "seed": 0
+        },
+        "result": {
+          "n_cells_before": 21797,
+          "n_doublets": 77,
+          "doublet_rate": 0.003532596228838831,
+          "removed": true
+        },
+        "started_utc": "2026-12-07T13:48:00+00:00",
+        "seconds": 14.42
+      },
+      {
+        "index": 5,
+        "step": "normalise",
+        "parameters": {
+          "target_sum": 10000.0
+        },
+        "result": {
+          "target_sum": 10000.0,
+          "transform": "log1p(counts / total * target_sum)"
+        },
+        "started_utc": "2026-12-07T13:48:15+00:00",
+        "seconds": 0.18
+      },
+      {
+        "index": 6,
+        "step": "select_hvg",
+        "parameters": {
+          "n_top_genes": 2000,
+          "flavor": "seurat_v3",
+          "batch_key": "donor_id"
+        },
+        "result": {
+          "n_top_genes": 2000,
+          "flavor": "seurat_v3",
+          "batch_key": "donor_id",
+          "top_genes": [
+            "MALAT1",
+            "UMOD",
+            "DEFB1",
+            "TMSB4X",
+            "IGFBP5",
+            "WFDC2",
+            "SLC12A1",
+            "ATP6V1G3",
+            "SLC26A7",
+            "AQP2"
+          ]
+        },
+        "started_utc": "2026-12-07T13:48:15+00:00",
+        "seconds": 1.75
+      },
+      {
+        "index": 7,
+        "step": "pca_and_neighbour_graph",
+        "parameters": {
+          "n_pcs": 50,
+          "n_neighbors": 15,
+          "seed": 0
+        },
+        "result": {
+          "n_pcs": 50,
+          "n_neighbors": 15,
+          "variance_explained": 0.37971499852864793
+        },
+        "started_utc": "2026-12-07T13:48:17+00:00",
+        "seconds": 14.13
+      },
+      {
+        "index": 8,
+        "step": "leiden",
+        "parameters": {
+          "resolution": 1.0,
+          "seed": 0
+        },
+        "result": {
+          "n_clusters": 30,
+          "nmi_with_donor": 0.2691960562745575
+        },
+        "started_utc": "2026-12-07T13:48:31+00:00",
+        "seconds": 0.58
+      },
+      {
+        "index": 9,
+        "step": "flag_target_cells",
+        "parameters": {
+          "cell_type": "epithelial cell of proximal tubule",
+          "markers": [
+            "LRP2",
+            "SLC34A1",
+            "ALDOB",
+            "CUBN",
+            "GATM"
+          ],
+          "rule": "cluster mean marker score > 0"
+        },
+        "result": {
+          "n_cells_flagged": 16261,
+          "clusters_flagged": [
+            "20",
+            "11",
+            "29",
+            "28",
+            "7",
+            "8",
+            "12",
+            "3",
+            "19",
+            "6",
+            "2",
+            "9",
+            "1",
+            "18",
+            "16",
+            "17"
+          ]
+        },
+        "started_utc": "2026-12-07T13:48:31+00:00",
+        "seconds": 0.19
+      },
+      {
+        "index": 10,
+        "step": "sex_differences",
+        "parameters": {
+          "cells": "marker_clusters",
+          "sex_source": "inferred",
+          "design": "~sample_type + sex_inferred",
+          "test": "DESeq2 Wald (pydeseq2), Benjamini-Hochberg",
+          "alpha": 0.05,
+          "gene_filter": ">=10 counts in at least half the donors of the smaller group",
+          "min_cells_per_donor": 50,
+          "n_permutations": 100,
+          "seed": 0
+        },
+        "result": {
+          "n_genes_tested": 13093,
+          "n_significant": 74,
+          "significant_by_chromosome": {
+            "autosome": 47,
+            "X": 16,
+            "Y": 11
+          },
+          "donors_per_group": {
+            "female": 10,
+            "male": 9
+          }
+        },
+        "started_utc": "2026-12-07T13:48:32+00:00",
+        "seconds": 310.02
+      },
+      {
+        "index": 11,
+        "step": "flag_target_cells",
+        "parameters": {
+          "cell_type": "epithelial cell of proximal tubule",
+          "markers": [
+            "LRP2",
+            "SLC34A1",
+            "ALDOB",
+            "CUBN",
+            "GATM"
+          ],
+          "rule": "cluster mean marker score > 0"
+        },
+        "result": {
+          "n_cells_flagged": 16261,
+          "clusters_flagged": [
+            "20",
+            "11",
+            "29",
+            "28",
+            "7",
+            "8",
+            "12",
+            "3",
+            "19",
+            "6",
+            "2",
+            "9",
+            "1",
+            "18",
+            "16",
+            "17"
+          ]
+        },
+        "started_utc": "2026-12-07T13:53:42+00:00",
+        "seconds": 0.18
+      },
+      {
+        "index": 12,
+        "step": "find_markers",
+        "parameters": {
+          "groupby": "leiden",
+          "method": "wilcoxon",
+          "n_genes": 5,
+          "clusters": null
+        },
+        "result": {
+          "n_markers": 150
+        },
+        "started_utc": "2026-12-07T13:58:26+00:00",
+        "seconds": 14.38
+      },
+      {
+        "index": 13,
+        "step": "annotate_clusters",
+        "parameters": {
+          "panel": "KIDNEY_CORTEX_PANEL (src/single_cell_omics_mcp/markers.py)",
+          "n_labels": 16,
+          "min_score": 0.5
+        },
+        "result": {
+          "cells_per_label": {
+            "epithelial cell of proximal tubule": 10985,
+            "kidney loop of Henle descending limb epithelial cell": 5276,
+            "mononuclear phagocyte": 1011,
+            "kidney loop of Henle cortical thick ascending limb epithelial cell": 759,
+            "natural killer cell": 743,
+            "kidney distal convoluted tubule epithelial cell": 707,
+            "T cell": 640,
+            "renal principal cell": 428,
+            "renal alpha-intercalated cell": 357,
+            "kidney capillary endothelial cell": 337,
+            "mesangial cell": 241,
+            "renal beta-intercalated cell": 94,
+            "parietal epithelial cell": 74,
+            "B cell": 68
+          }
+        },
+        "started_utc": "2026-12-07T13:58:40+00:00",
+        "seconds": 1.83
+      },
+      {
+        "index": 14,
+        "step": "compare_annotations",
+        "parameters": {
+          "prediction": "marker_annotation",
+          "reference": "cell_type"
+        },
+        "result": {
+          "prediction_key": "marker_annotation",
+          "reference_key": "cell_type",
+          "n_cells": 21621,
+          "accuracy": 0.6950187317885389,
+          "balanced_accuracy": 0.6406719024268406,
+          "macro_f1": 0.5980976068001177,
+          "majority_class_accuracy": 0.7493177928865455,
+          "adjusted_rand_index": 0.5260651706866374,
+          "normalised_mutual_information": 0.7705884086461996
+        },
+        "started_utc": "2026-12-07T13:58:42+00:00",
+        "seconds": 0.08
+      },
+      {
+        "index": 15,
+        "step": "compare_annotations",
+        "parameters": {
+          "prediction": "leiden",
+          "reference": "cell_type"
+        },
+        "result": {
+          "prediction_key": "leiden",
+          "reference_key": "cell_type",
+          "n_cells": 21621,
+          "accuracy": null,
+          "balanced_accuracy": null,
+          "macro_f1": null,
+          "majority_class_accuracy": 0.7493177928865455,
+          "adjusted_rand_index": 0.08934150376475665,
+          "normalised_mutual_information": 0.5072728315840389
+        },
+        "started_utc": "2026-12-07T13:58:42+00:00",
+        "seconds": 0.05
+      },
+      {
+        "index": 16,
+        "step": "foundation_model_embeddings",
+        "parameters": {
+          "key": "X_geneformer"
+        },
+        "result": {
+          "model": "Geneformer V1 (6 layers, 256-d, about 10M parameters)",
+          "repository": "https://huggingface.co/ctheodoris/Geneformer",
+          "revision": "1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5",
+          "subfolder": "Geneformer-V1-10M",
+          "licence": "Apache-2.0",
+          "use": "zero-shot cell embeddings: mean of second-to-last layer over the cell's genes",
+          "input": "rank value encoding, up to 2048 genes per cell",
+          "n_cells": 21720,
+          "n_dims": 256,
+          "from_cache": true,
+          "device": "mps",
+          "count_coverage": 0.9735,
+          "genes_in_vocabulary": 17040,
+          "median_tokens_per_cell": 2048
+        },
+        "started_utc": "2026-12-07T13:58:43+00:00",
+        "seconds": 0.01
+      },
+      {
+        "index": 17,
+        "step": "compare_embeddings",
+        "parameters": {
+          "k": 15,
+          "n_folds": 5,
+          "metric": "cosine"
+        },
+        "result": {
+          "PCA of highly variable genes": {
+            "macro_f1": 0.8810811147037256,
+            "accuracy": 0.9901022154386938,
+            "balanced_accuracy": 0.8854818737275284
+          },
+          "Geneformer zero-shot": {
+            "macro_f1": 0.49300963790725816,
+            "accuracy": 0.9326118125896119,
+            "balanced_accuracy": 0.47197843226161995
+          }
+        },
+        "started_utc": "2026-12-07T13:58:43+00:00",
+        "seconds": 12.82
+      }
+    ]
+  },
+  "defaults": {
+    "min_genes": 200,
+    "min_counts": 500,
+    "max_pct_mt": 40.0,
+    "min_cells_per_gene": 3,
+    "target_sum": 10000.0,
+    "n_top_genes": 2000,
+    "n_pcs": 50,
+    "n_neighbors": 15,
+    "resolution": 1.0,
+    "marker_method": "wilcoxon",
+    "n_marker_genes": 10,
+    "seed": 0
+  },
+  "seconds": 661.8
+}

@@ -1,0 +1,1073 @@
+{
+  "question": "Is the recorded sex of every donor consistent with their gene expression, and how many genes differ between male and female donors in proximal tubule cells in the default donor-level comparison? Report the total number of significant genes as the value.",
+  "model": "claude-opus-5-5[1m] (via Claude Code)",
+  "answer": "**No, the recorded sex doesn't match the expression data for 2 of the 19 donors.** The donor-level comparison finds **74 genes** that differ between male and female donors in proximal tubule cells.\n\n**Sex check.** Sex was inferred from XIST and Y-chromosome gene counts. 17 donors match their recorded sex. Two don't:\n- **HKB26** is recorded as female, but its expression says male (no XIST; Y-gene level about 658 counts per million). The authors' own grouping also says male.\n- **HKB27** is recorded as male, but its expression says female (XIST about 447 counts per million; no Y-gene signal). The authors' own grouping also says female.\n\nSo the error is in the file's standardised sex column, not in the samples.\n\n**Male vs. female in proximal tubule cells.** This used the default settings: sex inferred from expression, so the two mislabelled donors are counted correctly, and the model adjusts for sample type. It compared one summed profile per donor, 10 female and 9 male, across 16,261 proximal tubule cells:\n- 13,093 genes were tested.\n- **74 were significant** (adjusted p < 0.05).\n- By chromosome: 47 autosomal, 16 on X and 11 on Y. All 11 Y genes that were tested came out significant.\n- The strongest results are the expected sex-chromosome genes: RPS4Y1, EIF1AY and DDX3Y are higher in males, and XIST is higher in females.\n- The top autosomal gene is TAGLN3, higher in males.",
+  "value": 74,
+  "answerable": true,
+  "turns": 8,
+  "input_tokens": 14,
+  "output_tokens": 949,
+  "stopped": "final_answer",
+  "calls": [
+    {
+      "tool": "load_dataset",
+      "arguments": {},
+      "is_error": false,
+      "seconds": 0.0,
+      "result": {
+        "name": "Living donor kidney",
+        "source": "CZ CELLxGENE Discover",
+        "dataset_id": "0bae7ebf-eb54-46a6-be9a-3461cecefa4c",
+        "dataset_version_id": "a305d1c6-2e04-42af-8643-ff300cfafacf",
+        "licence": "CC BY 4.0 (all data on CZ CELLxGENE Discover)",
+        "publication_doi": "10.1038/s41467-022-35297-z",
+        "n_cells": 27675,
+        "n_genes": 26791,
+        "n_donors": 19,
+        "cells_per_label": {
+          "epithelial cell of proximal tubule": 20983,
+          "kidney loop of Henle cortical thick ascending limb epithelial cell": 1156,
+          "kidney loop of Henle descending limb epithelial cell": 1011,
+          "mononuclear phagocyte": 999,
+          "T cell": 938,
+          "kidney capillary endothelial cell": 572,
+          "natural killer cell": 466,
+          "renal principal cell": 455,
+          "renal alpha-intercalated cell": 304,
+          "renal beta-intercalated cell": 130,
+          "mesangial cell": 130,
+          "kidney connecting tubule epithelial cell": 122,
+          "kidney distal convoluted tubule epithelial cell": 109,
+          "unknown": 107,
+          "B cell": 68,
+          "parietal epithelial cell": 64,
+          "kidney cortex collecting duct epithelial cell": 45,
+          "podocyte": 16
+        }
+      }
+    },
+    {
+      "tool": "check_donor_sex",
+      "arguments": {},
+      "is_error": false,
+      "seconds": 0.0,
+      "result": {
+        "donors": [
+          {
+            "donor": "HKB10",
+            "n_cells": 584,
+            "recorded": "female",
+            "authors": "female",
+            "inferred": "female",
+            "xist_cpm": 303.9411768135886,
+            "y_cpm": 0,
+            "agrees": true
+          },
+          {
+            "donor": "HKB11",
+            "n_cells": 315,
+            "recorded": "female",
+            "authors": "female",
+            "inferred": "female",
+            "xist_cpm": 247.82801433911948,
+            "y_cpm": 0.49864791617529064,
+            "agrees": true
+          },
+          {
+            "donor": "HKB13",
+            "n_cells": 938,
+            "recorded": "female",
+            "authors": "female",
+            "inferred": "female",
+            "xist_cpm": 282.7251305025227,
+            "y_cpm": 0.3466893077897274,
+            "agrees": true
+          },
+          {
+            "donor": "HKB14",
+            "n_cells": 1080,
+            "recorded": "male",
+            "authors": "male",
+            "inferred": "male",
+            "xist_cpm": 0,
+            "y_cpm": 614.6919797364654,
+            "agrees": true
+          },
+          {
+            "donor": "HKB15",
+            "n_cells": 4738,
+            "recorded": "male",
+            "authors": "male",
+            "inferred": "male",
+            "xist_cpm": 0,
+            "y_cpm": 735.8316895959404,
+            "agrees": true
+          },
+          {
+            "donor": "HKB16",
+            "n_cells": 2366,
+            "recorded": "female",
+            "authors": "female",
+            "inferred": "female",
+            "xist_cpm": 37.67463809577785,
+            "y_cpm": 0.10810513083436972,
+            "agrees": true
+          },
+          {
+            "donor": "HKB17",
+            "n_cells": 3739,
+            "recorded": "female",
+            "authors": "female",
+            "inferred": "female",
+            "xist_cpm": 99.31212032809287,
+            "y_cpm": 0.12564792551631182,
+            "agrees": true
+          },
+          {
+            "donor": "HKB18",
+            "n_cells": 3280,
+            "recorded": "female",
+            "authors": "female",
+            "inferred": "female",
+            "xist_cpm": 94.70345375693579,
+            "y_cpm": 0.17936260181237837,
+            "agrees": true
+          },
+          {
+            "donor": "HKB19",
+            "n_cells": 126,
+            "recorded": "male",
+            "authors": "male",
+            "inferred": "male",
+            "xist_cpm": 0,
+            "y_cpm": 550.0938054699853,
+            "agrees": true
+          },
+          {
+            "donor": "HKB21",
+            "n_cells": 344,
+            "recorded": "male",
+            "authors": "male",
+            "inferred": "male",
+            "xist_cpm": 0,
+            "y_cpm": 720.0652606898218,
+            "agrees": true
+          },
+          {
+            "donor": "HKB23",
+            "n_cells": 1102,
+            "recorded": "male",
+            "authors": "male",
+            "inferred": "male",
+            "xist_cpm": 0,
+            "y_cpm": 727.8660207775386,
+            "agrees": true
+          },
+          {
+            "donor": "HKB24",
+            "n_cells": 1182,
+            "recorded": "female",
+            "authors": "female",
+            "inferred": "female",
+            "xist_cpm": 184.26180592063875,
+            "y_cpm": 0,
+            "agrees": true
+          },
+          {
+            "donor": "HKB26",
+            "n_cells": 553,
+            "recorded": "female",
+            "authors": "male",
+            "inferred": "male",
+            "xist_cpm": 0,
+            "y_cpm": 657.8464263166379,
+            "agrees": false
+          },
+          {
+            "donor": "HKB27",
+            "n_cells": 1041,
+            "recorded": "male",
+            "authors": "female",
+            "inferred": "female",
+            "xist_cpm": 446.76052367275736,
+            "y_cpm": 0,
+            "agrees": false
+          },
+          {
+            "donor": "HKB28",
+            "n_cells": 712,
+            "recorded": "male",
+            "authors": "male",
+            "inferred": "male",
+            "xist_cpm": 0,
+            "y_cpm": 683.5393711224845,
+            "agrees": true
+          },
+          {
+            "donor": "HKB31",
+            "n_cells": 606,
+            "recorded": "female",
+            "authors": "female",
+            "inferred": "female",
+            "xist_cpm": 135.83753480289099,
+            "y_cpm": 0.17527423845534318,
+            "agrees": true
+          },
+          {
+            "donor": "HKB32",
+            "n_cells": 1811,
+            "recorded": "male",
+            "authors": "male",
+            "inferred": "male",
+            "xist_cpm": 0,
+            "y_cpm": 720.383596115796,
+            "agrees": true
+          },
+          {
+            "donor": "HKB33",
+            "n_cells": 1894,
+            "recorded": "female",
+            "authors": "female",
+            "inferred": "female",
+            "xist_cpm": 199.6818881782433,
+            "y_cpm": 0.10067148383072512,
+            "agrees": true
+          },
+          {
+            "donor": "HKB34",
+            "n_cells": 1264,
+            "recorded": "male",
+            "authors": "male",
+            "inferred": "male",
+            "xist_cpm": 0,
+            "y_cpm": 629.4640416071795,
+            "agrees": true
+          }
+        ],
+        "n_y_genes": 26,
+        "mismatched": [
+          "HKB26",
+          "HKB27"
+        ],
+        "note": "recorded = the standardised 'sex' column of the file; authors = the grouping the dataset's authors used; inferred = from XIST and Y-chromosome counts."
+      }
+    },
+    {
+      "tool": "run_qc",
+      "arguments": {},
+      "is_error": false,
+      "seconds": 0.0,
+      "result": {
+        "n_cells_before": 27675,
+        "n_cells_after": 21720,
+        "n_genes_before": 26791,
+        "n_genes_after": 22626,
+        "removed_low_genes": 0,
+        "removed_low_counts": 0,
+        "removed_high_mt": 5878,
+        "n_doublets_removed": 77,
+        "median_genes_per_cell": 2125,
+        "median_counts_per_cell": 7110,
+        "median_pct_mt": 24.02120018005371
+      }
+    },
+    {
+      "tool": "cluster_cells",
+      "arguments": {},
+      "is_error": false,
+      "seconds": 0.0,
+      "result": {
+        "key": "leiden",
+        "resolution": 1,
+        "n_clusters": 30,
+        "sizes": [
+          {
+            "cluster": "7",
+            "n_cells": 2338
+          },
+          {
+            "cluster": "16",
+            "n_cells": 2171
+          },
+          {
+            "cluster": "9",
+            "n_cells": 1829
+          },
+          {
+            "cluster": "6",
+            "n_cells": 1756
+          },
+          {
+            "cluster": "17",
+            "n_cells": 1744
+          },
+          {
+            "cluster": "8",
+            "n_cells": 1604
+          },
+          {
+            "cluster": "3",
+            "n_cells": 1155
+          },
+          {
+            "cluster": "18",
+            "n_cells": 909
+          },
+          {
+            "cluster": "10",
+            "n_cells": 759
+          },
+          {
+            "cluster": "23",
+            "n_cells": 743
+          },
+          {
+            "cluster": "21",
+            "n_cells": 707
+          },
+          {
+            "cluster": "26",
+            "n_cells": 640
+          },
+          {
+            "cluster": "25",
+            "n_cells": 531
+          },
+          {
+            "cluster": "2",
+            "n_cells": 528
+          },
+          {
+            "cluster": "24",
+            "n_cells": 480
+          },
+          {
+            "cluster": "4",
+            "n_cells": 428
+          },
+          {
+            "cluster": "1",
+            "n_cells": 414
+          },
+          {
+            "cluster": "19",
+            "n_cells": 397
+          },
+          {
+            "cluster": "11",
+            "n_cells": 379
+          },
+          {
+            "cluster": "0",
+            "n_cells": 357
+          },
+          {
+            "cluster": "28",
+            "n_cells": 323
+          },
+          {
+            "cluster": "20",
+            "n_cells": 320
+          },
+          {
+            "cluster": "29",
+            "n_cells": 312
+          },
+          {
+            "cluster": "15",
+            "n_cells": 299
+          },
+          {
+            "cluster": "13",
+            "n_cells": 241
+          },
+          {
+            "cluster": "22",
+            "n_cells": 94
+          },
+          {
+            "cluster": "12",
+            "n_cells": 82
+          },
+          {
+            "cluster": "14",
+            "n_cells": 74
+          },
+          {
+            "cluster": "27",
+            "n_cells": 68
+          },
+          {
+            "cluster": "5",
+            "n_cells": 38
+          }
+        ],
+        "nmi_with_donor": 0.2691960562745575
+      }
+    },
+    {
+      "tool": "sex_differences",
+      "arguments": {},
+      "is_error": false,
+      "seconds": 0.0,
+      "result": {
+        "question": "Which genes differ between male and female donors in proximal tubule cells, with donors as the unit of replication?",
+        "cell_key": "is_proximal_tubule",
+        "group": "sex_inferred",
+        "design": "~sample_type + sex_inferred",
+        "n_cells": 16261,
+        "donors_per_group": {
+          "female": 10,
+          "male": 9
+        },
+        "donors_per_stratum": {
+          "CD45/female": 5,
+          "CD45/male": 5,
+          "Total/female": 5,
+          "Total/male": 4
+        },
+        "min_cells_per_donor": 64,
+        "n_genes_tested": 13093,
+        "tested_by_chromosome": {
+          "autosome": 12637,
+          "X": 425,
+          "mitochondrial": 13,
+          "Y": 11,
+          "unknown": 7
+        },
+        "n_significant": 74,
+        "significant_by_chromosome": {
+          "autosome": 47,
+          "X": 16,
+          "Y": 11
+        },
+        "n_significant_large": 40,
+        "y_genes_tested": 11,
+        "y_genes_significant": 11,
+        "xist_log2_fold_change": -10.74388301216391,
+        "autosomal_same_direction_in_both_strata": 1,
+        "top_autosomal": [
+          {
+            "gene_symbol": "TAGLN3",
+            "ensembl_id": "ENSG00000144834",
+            "chromosome": "chr3",
+            "base_mean": 100.47572546439585,
+            "log2_fold_change": 1.980615071450671,
+            "p_adj": 2.0658365792058533e-13
+          },
+          {
+            "gene_symbol": "IGSF5",
+            "ensembl_id": "ENSG00000183067",
+            "chromosome": "chr21",
+            "base_mean": 5.609249700026993,
+            "log2_fold_change": 2.3492211248108723,
+            "p_adj": 4.119685253784628e-05
+          },
+          {
+            "gene_symbol": "PCP4",
+            "ensembl_id": "ENSG00000183036",
+            "chromosome": "chr21",
+            "base_mean": 165.3217053819343,
+            "log2_fold_change": 2.9266219490646237,
+            "p_adj": 0.000454900843793826
+          },
+          {
+            "gene_symbol": "WDR81",
+            "ensembl_id": "ENSG00000167716",
+            "chromosome": "chr17",
+            "base_mean": 68.49022359238697,
+            "log2_fold_change": 0.8192579748850517,
+            "p_adj": 0.0009194853771163258
+          },
+          {
+            "gene_symbol": "MIR29B2CHG",
+            "ensembl_id": "ENSG00000203709",
+            "chromosome": "chr1",
+            "base_mean": 37.26054176240833,
+            "log2_fold_change": -1.5547167684433132,
+            "p_adj": 0.0025322185782142297
+          },
+          {
+            "gene_symbol": "DAP",
+            "ensembl_id": "ENSG00000112977",
+            "chromosome": "chr5",
+            "base_mean": 267.3374735773223,
+            "log2_fold_change": 0.3564851911858022,
+            "p_adj": 0.0025322185782142297
+          },
+          {
+            "gene_symbol": "ENDOD1",
+            "ensembl_id": "ENSG00000149218",
+            "chromosome": "chr11",
+            "base_mean": 47.17041770739721,
+            "log2_fold_change": -0.848750399610448,
+            "p_adj": 0.002756365895694916
+          },
+          {
+            "gene_symbol": "NEGR1",
+            "ensembl_id": "ENSG00000172260",
+            "chromosome": "chr1",
+            "base_mean": 8.906246611975732,
+            "log2_fold_change": 1.9931600075543805,
+            "p_adj": 0.0029910480954846125
+          },
+          {
+            "gene_symbol": "DNAH5",
+            "ensembl_id": "ENSG00000039139",
+            "chromosome": "chr5",
+            "base_mean": 21.89060543749263,
+            "log2_fold_change": 2.3866976685007475,
+            "p_adj": 0.003897145400823974
+          },
+          {
+            "gene_symbol": "NRP1",
+            "ensembl_id": "ENSG00000099250",
+            "chromosome": "chr10",
+            "base_mean": 83.03860635037498,
+            "log2_fold_change": -0.706794716671209,
+            "p_adj": 0.003991172470425271
+          },
+          {
+            "gene_symbol": "CMYA5",
+            "ensembl_id": "ENSG00000164309",
+            "chromosome": "chr5",
+            "base_mean": 77.04573269192693,
+            "log2_fold_change": -1.1122794868542967,
+            "p_adj": 0.003991172470425271
+          },
+          {
+            "gene_symbol": "MUC20",
+            "ensembl_id": "ENSG00000176945",
+            "chromosome": "chr3",
+            "base_mean": 11.904750604533486,
+            "log2_fold_change": -1.6852730420345312,
+            "p_adj": 0.004470743668566032
+          },
+          {
+            "gene_symbol": "MLXIPL",
+            "ensembl_id": "ENSG00000009950",
+            "chromosome": "chr7",
+            "base_mean": 93.05513529640366,
+            "log2_fold_change": -0.9097573707751319,
+            "p_adj": 0.005746667260153853
+          },
+          {
+            "gene_symbol": "FGF9",
+            "ensembl_id": "ENSG00000102678",
+            "chromosome": "chr13",
+            "base_mean": 9.322945715493248,
+            "log2_fold_change": -1.8407051436334838,
+            "p_adj": 0.007970665464271583
+          },
+          {
+            "gene_symbol": "ENSG00000265287",
+            "ensembl_id": "ENSG00000265287",
+            "chromosome": "chr17",
+            "base_mean": 11.298915157705244,
+            "log2_fold_change": -2.5577141612374037,
+            "p_adj": 0.008014066389745384
+          }
+        ],
+        "top_sex_chromosome": [
+          {
+            "gene_symbol": "RPS4Y1",
+            "ensembl_id": "ENSG00000129824",
+            "chromosome": "chrY",
+            "base_mean": 1046.734750553256,
+            "log2_fold_change": 13.952814788545805,
+            "p_adj": 6.193498363786192e-107
+          },
+          {
+            "gene_symbol": "EIF1AY",
+            "ensembl_id": "ENSG00000198692",
+            "chromosome": "chrY",
+            "base_mean": 159.02495941353058,
+            "log2_fold_change": 11.24299748772756,
+            "p_adj": 1.2433025898179773e-70
+          },
+          {
+            "gene_symbol": "DDX3Y",
+            "ensembl_id": "ENSG00000067048",
+            "chromosome": "chrY",
+            "base_mean": 60.730147192175885,
+            "log2_fold_change": 9.82309214878905,
+            "p_adj": 7.5317402534384795e-53
+          },
+          {
+            "gene_symbol": "TTTY14",
+            "ensembl_id": "ENSG00000176728",
+            "chromosome": "chrY",
+            "base_mean": 46.42327728069028,
+            "log2_fold_change": 9.454593729670638,
+            "p_adj": 6.170011786081055e-48
+          },
+          {
+            "gene_symbol": "ZFY-AS1",
+            "ensembl_id": "ENSG00000233070",
+            "chromosome": "chrY",
+            "base_mean": 42.92379824255898,
+            "log2_fold_change": 9.355789915588641,
+            "p_adj": 6.211343605432468e-47
+          },
+          {
+            "gene_symbol": "XIST",
+            "ensembl_id": "ENSG00000229807",
+            "chromosome": "chrX",
+            "base_mean": 251.91081996775267,
+            "log2_fold_change": -10.74388301216391,
+            "p_adj": 2.503901287064351e-45
+          },
+          {
+            "gene_symbol": "USP9Y",
+            "ensembl_id": "ENSG00000114374",
+            "chromosome": "chrY",
+            "base_mean": 26.94828930312524,
+            "log2_fold_change": 8.6477755376436,
+            "p_adj": 6.63720651989919e-41
+          },
+          {
+            "gene_symbol": "ZFY",
+            "ensembl_id": "ENSG00000067646",
+            "chromosome": "chrY",
+            "base_mean": 18.46483022721663,
+            "log2_fold_change": 8.101004381219784,
+            "p_adj": 2.9005877701343495e-30
+          },
+          {
+            "gene_symbol": "KDM5D",
+            "ensembl_id": "ENSG00000012817",
+            "chromosome": "chrY",
+            "base_mean": 9.878961965104107,
+            "log2_fold_change": 7.239705343377814,
+            "p_adj": 1.1472418626327688e-23
+          },
+          {
+            "gene_symbol": "TMSB4Y",
+            "ensembl_id": "ENSG00000154620",
+            "chromosome": "chrY",
+            "base_mean": 6.925823061552008,
+            "log2_fold_change": 6.768844219115626,
+            "p_adj": 4.72973528121471e-22
+          },
+          {
+            "gene_symbol": "TTTY9B",
+            "ensembl_id": "ENSG00000131007",
+            "chromosome": "chrY",
+            "base_mean": 6.8958335002221425,
+            "log2_fold_change": 6.729218348284345,
+            "p_adj": 3.654646533505905e-20
+          },
+          {
+            "gene_symbol": "UTY",
+            "ensembl_id": "ENSG00000183878",
+            "chromosome": "chrY",
+            "base_mean": 8.345514854749805,
+            "log2_fold_change": 6.82978772627783,
+            "p_adj": 3.654646533505905e-20
+          },
+          {
+            "gene_symbol": "HAUS7",
+            "ensembl_id": "ENSG00000213397",
+            "chromosome": "chrX",
+            "base_mean": 16.333831235566173,
+            "log2_fold_change": 1.9509692433471415,
+            "p_adj": 7.667804382325749e-07
+          },
+          {
+            "gene_symbol": "JPX",
+            "ensembl_id": "ENSG00000225470",
+            "chromosome": "chrX",
+            "base_mean": 142.33652291360144,
+            "log2_fold_change": -0.9224654793335308,
+            "p_adj": 0.00010136522871326915
+          },
+          {
+            "gene_symbol": "PUDP",
+            "ensembl_id": "ENSG00000130021",
+            "chromosome": "chrX",
+            "base_mean": 41.77201246153014,
+            "log2_fold_change": -0.8414474185138145,
+            "p_adj": 0.0002827861671899062
+          },
+          {
+            "gene_symbol": "ARSD",
+            "ensembl_id": "ENSG00000006756",
+            "chromosome": "chrX",
+            "base_mean": 115.16197050549631,
+            "log2_fold_change": -1.050646877415517,
+            "p_adj": 0.0006854199889878782
+          },
+          {
+            "gene_symbol": "TBC1D8B",
+            "ensembl_id": "ENSG00000133138",
+            "chromosome": "chrX",
+            "base_mean": 98.24971155883755,
+            "log2_fold_change": 1.1338757327051425,
+            "p_adj": 0.0009928853347045677
+          },
+          {
+            "gene_symbol": "EIF1AX",
+            "ensembl_id": "ENSG00000173674",
+            "chromosome": "chrX",
+            "base_mean": 919.5854935407651,
+            "log2_fold_change": -0.4954169508709367,
+            "p_adj": 0.0009939799726829909
+          },
+          {
+            "gene_symbol": "ACE2",
+            "ensembl_id": "ENSG00000130234",
+            "chromosome": "chrX",
+            "base_mean": 196.43364471434302,
+            "log2_fold_change": -0.860607833748491,
+            "p_adj": 0.001667315609677519
+          },
+          {
+            "gene_symbol": "DDX3X",
+            "ensembl_id": "ENSG00000215301",
+            "chromosome": "chrX",
+            "base_mean": 482.0211264454181,
+            "log2_fold_change": -0.46888571381074895,
+            "p_adj": 0.0025322185782142297
+          },
+          {
+            "gene_symbol": "KDM6A",
+            "ensembl_id": "ENSG00000147050",
+            "chromosome": "chrX",
+            "base_mean": 39.508754422012416,
+            "log2_fold_change": -0.8859222812575005,
+            "p_adj": 0.0034094436654071307
+          },
+          {
+            "gene_symbol": "TRAPPC2",
+            "ensembl_id": "ENSG00000196459",
+            "chromosome": "chrX",
+            "base_mean": 47.20862513427289,
+            "log2_fold_change": -0.7279456799041424,
+            "p_adj": 0.004061061482249877
+          },
+          {
+            "gene_symbol": "KDM5C",
+            "ensembl_id": "ENSG00000126012",
+            "chromosome": "chrX",
+            "base_mean": 37.71452343416577,
+            "log2_fold_change": -0.6984765591957399,
+            "p_adj": 0.009381588895986814
+          },
+          {
+            "gene_symbol": "CLTRN",
+            "ensembl_id": "ENSG00000147003",
+            "chromosome": "chrX",
+            "base_mean": 892.693956949314,
+            "log2_fold_change": -0.7096114643402349,
+            "p_adj": 0.010118826198194713
+          },
+          {
+            "gene_symbol": "ZFX",
+            "ensembl_id": "ENSG00000005889",
+            "chromosome": "chrX",
+            "base_mean": 75.37017128773583,
+            "log2_fold_change": -0.5534581662574083,
+            "p_adj": 0.012617481441307445
+          },
+          {
+            "gene_symbol": "EIF2S3",
+            "ensembl_id": "ENSG00000130741",
+            "chromosome": "chrX",
+            "base_mean": 282.2666396313928,
+            "log2_fold_change": -0.3100493619332494,
+            "p_adj": 0.012738533250122828
+          },
+          {
+            "gene_symbol": "ZRSR2",
+            "ensembl_id": "ENSG00000169249",
+            "chromosome": "chrX",
+            "base_mean": 38.858908821569365,
+            "log2_fold_change": -0.8005112840878399,
+            "p_adj": 0.01933125276710149
+          }
+        ],
+        "permutation_autosomal_hits": [],
+        "cell_level_hits": null,
+        "cell_level_hits_shuffled": [],
+        "alpha": 0.05,
+        "note": "log2_fold_change > 0 means higher in males. A gene is 'significant' at Benjamini-Hochberg adjusted p < 0.05. permutation_autosomal_hits: number of autosomal genes significant when sex is shuffled between donors (one number per shuffle). cell_level_hits: the same comparison done wrongly, with every cell as a sample."
+      }
+    }
+  ],
+  "provenance": {
+    "dataset": {
+      "name": "Living donor kidney",
+      "source": "CZ CELLxGENE Discover",
+      "collection_id": "dc3a5256-5c39-4a21-ac0c-4ede3e7b2323",
+      "dataset_id": "0bae7ebf-eb54-46a6-be9a-3461cecefa4c",
+      "dataset_version_id": "a305d1c6-2e04-42af-8643-ff300cfafacf",
+      "url": "https://datasets.cellxgene.cziscience.com/a305d1c6-2e04-42af-8643-ff300cfafacf.h5ad",
+      "sha256": "b4b31a4bf1c7448ec818f8831553d69a10fffdbd4cbdbccdd4fa6374f86c2565",
+      "licence": "CC BY 4.0 (all data on CZ CELLxGENE Discover)",
+      "publication_doi": "10.1038/s41467-022-35297-z",
+      "organism": "Homo sapiens",
+      "tissue": "cortex of kidney (biopsies from healthy living donors)",
+      "assay": "10x 3' v3 (droplet, whole cells)",
+      "n_cells": 27675,
+      "n_donors": 19,
+      "label_column": "cell_type",
+      "donor_column": "donor_id"
+    },
+    "seed": 0,
+    "environment": {
+      "python": "3.12.12",
+      "platform": "macOS-26.7.3-arm64-arm-64bit",
+      "packages": {
+        "single-cell-omics-mcp": "0.1.0",
+        "scanpy": "1.12.6",
+        "anndata": "0.13.5",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "pandas": "3.1.2",
+        "scikit-learn": "1.9.1",
+        "igraph": "1.0.0",
+        "leidenalg": "0.12.0",
+        "pydeseq2": "0.7.0",
+        "scikit-image": "0.26.0",
+        "torch": "2.15.0",
+        "transformers": "5.26.0",
+        "mcp": "2.3.0",
+        "anthropic": "2.17.0"
+      }
+    },
+    "steps": [
+      {
+        "index": 1,
+        "step": "load_dataset",
+        "parameters": {
+          "dataset_version_id": "a305d1c6-2e04-42af-8643-ff300cfafacf",
+          "sha256": "b4b31a4bf1c7448ec818f8831553d69a10fffdbd4cbdbccdd4fa6374f86c2565"
+        },
+        "result": {
+          "n_cells": 27675,
+          "n_genes": 26791
+        },
+        "started_utc": "2026-12-07T14:08:29+00:00",
+        "seconds": 4.22
+      },
+      {
+        "index": 2,
+        "step": "check_donor_sex",
+        "parameters": {
+          "xist_present_cpm": 10,
+          "y_present_cpm": 50
+        },
+        "result": {
+          "mismatched": [
+            "HKB26",
+            "HKB27"
+          ],
+          "inferred": {
+            "HKB10": "female",
+            "HKB11": "female",
+            "HKB13": "female",
+            "HKB14": "male",
+            "HKB15": "male",
+            "HKB16": "female",
+            "HKB17": "female",
+            "HKB18": "female",
+            "HKB19": "male",
+            "HKB21": "male",
+            "HKB23": "male",
+            "HKB24": "female",
+            "HKB26": "male",
+            "HKB27": "female",
+            "HKB28": "male",
+            "HKB31": "female",
+            "HKB32": "male",
+            "HKB33": "female",
+            "HKB34": "male"
+          }
+        },
+        "started_utc": "2026-12-07T14:08:35+00:00",
+        "seconds": 0.15
+      },
+      {
+        "index": 3,
+        "step": "run_qc",
+        "parameters": {
+          "min_genes": 200,
+          "min_counts": 500,
+          "max_pct_mt": 40,
+          "min_cells_per_gene": 3
+        },
+        "result": {
+          "n_cells_before": 27675,
+          "n_cells_after": 21797,
+          "n_genes_before": 26791,
+          "n_genes_after": 22626,
+          "removed_low_genes": 0,
+          "removed_low_counts": 0,
+          "removed_high_mt": 5878,
+          "n_doublets_removed": 0,
+          "median_genes_per_cell": 2125,
+          "median_counts_per_cell": 7110,
+          "median_pct_mt": 24.02120018005371
+        },
+        "started_utc": "2026-12-07T14:08:35+00:00",
+        "seconds": 0.89
+      },
+      {
+        "index": 4,
+        "step": "remove_doublets",
+        "parameters": {
+          "method": "scrublet",
+          "batch_key": "donor_id",
+          "seed": 0
+        },
+        "result": {
+          "n_cells_before": 21797,
+          "n_doublets": 77,
+          "doublet_rate": 0.003532596228838831,
+          "removed": true
+        },
+        "started_utc": "2026-12-07T14:08:36+00:00",
+        "seconds": 10.67
+      },
+      {
+        "index": 5,
+        "step": "normalise",
+        "parameters": {
+          "target_sum": 10000
+        },
+        "result": {
+          "target_sum": 10000,
+          "transform": "log1p(counts / total * target_sum)"
+        },
+        "started_utc": "2026-12-07T14:08:47+00:00",
+        "seconds": 0.19
+      },
+      {
+        "index": 6,
+        "step": "select_hvg",
+        "parameters": {
+          "n_top_genes": 2000,
+          "flavor": "seurat_v3",
+          "batch_key": "donor_id"
+        },
+        "result": {
+          "n_top_genes": 2000,
+          "flavor": "seurat_v3",
+          "batch_key": "donor_id",
+          "top_genes": [
+            "MALAT1",
+            "UMOD",
+            "DEFB1",
+            "TMSB4X",
+            "IGFBP5",
+            "WFDC2",
+            "SLC12A1",
+            "ATP6V1G3",
+            "SLC26A7",
+            "AQP2"
+          ]
+        },
+        "started_utc": "2026-12-07T14:08:47+00:00",
+        "seconds": 1.2
+      },
+      {
+        "index": 7,
+        "step": "pca_and_neighbour_graph",
+        "parameters": {
+          "n_pcs": 50,
+          "n_neighbors": 15,
+          "seed": 0
+        },
+        "result": {
+          "n_pcs": 50,
+          "n_neighbors": 15,
+          "variance_explained": 0.37971499852864793
+        },
+        "started_utc": "2026-12-07T14:08:49+00:00",
+        "seconds": 4.86
+      },
+      {
+        "index": 8,
+        "step": "leiden",
+        "parameters": {
+          "resolution": 1,
+          "seed": 0
+        },
+        "result": {
+          "n_clusters": 30,
+          "nmi_with_donor": 0.2691960562745575
+        },
+        "started_utc": "2026-12-07T14:08:54+00:00",
+        "seconds": 0.48
+      },
+      {
+        "index": 9,
+        "step": "flag_target_cells",
+        "parameters": {
+          "cell_type": "epithelial cell of proximal tubule",
+          "markers": [
+            "LRP2",
+            "SLC34A1",
+            "ALDOB",
+            "CUBN",
+            "GATM"
+          ],
+          "rule": "cluster mean marker score > 0"
+        },
+        "result": {
+          "n_cells_flagged": 16261,
+          "clusters_flagged": [
+            "20",
+            "11",
+            "29",
+            "28",
+            "7",
+            "8",
+            "12",
+            "3",
+            "19",
+            "6",
+            "2",
+            "9",
+            "1",
+            "18",
+            "16",
+            "17"
+          ]
+        },
+        "started_utc": "2026-12-07T14:08:55+00:00",
+        "seconds": 0.16
+      },
+      {
+        "index": 10,
+        "step": "sex_differences",
+        "parameters": {
+          "cells": "marker_clusters",
+          "sex_source": "inferred",
+          "design": "~sample_type + sex_inferred",
+          "test": "DESeq2 Wald (pydeseq2), Benjamini-Hochberg",
+          "alpha": 0.05,
+          "gene_filter": ">=10 counts in at least half the donors of the smaller group",
+          "min_cells_per_donor": 50,
+          "n_permutations": 0,
+          "seed": 0
+        },
+        "result": {
+          "n_genes_tested": 13093,
+          "n_significant": 74,
+          "significant_by_chromosome": {
+            "autosome": 47,
+            "X": 16,
+            "Y": 11
+          },
+          "donors_per_group": {
+            "female": 10,
+            "male": 9
+          }
+        },
+        "started_utc": "2026-12-07T14:08:55+00:00",
+        "seconds": 10.13
+      }
+    ]
+  }
+}
